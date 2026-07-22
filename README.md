@@ -1,290 +1,225 @@
-# 🤖 Guess the Imposter - Discord Bot
+# Guess the Imposter Discord Bot
 
-A social deduction Discord bot game built in Python using `discord.py`. Players try to identify the imposter based on their answers to slightly different questions. Designed for 3+ players with robust multiplayer handling.
+A Discord social-deduction game for three or more players. Most players receive the same question by DM, while one randomly selected imposter receives a similar question. Everyone answers publicly, discusses the responses, and votes for the imposter.
 
-## 🎮 Game Overview
+## Features
 
-In this social deduction game, players receive questions via DM - but one player (the imposter) gets a slightly different question! After everyone answers, players must discuss and vote to find the imposter. Points are awarded for successfully catching or escaping as the imposter.
+- Nine Discord slash commands
+- 300 normal/imposter question pairs
+- Configurable rounds and voting timers
+- Optional untimed voting
+- Automatic scoring and final leaderboard
+- Player, host, DM-failure, and server-leave handling
+- Independent games in multiple Discord servers
 
-**Key Features:**
-- 🎯 **Social Deduction**: Find the imposter through clever questioning and deduction
-- 🤖 **Automated Game Management**: Handles player joining/leaving, scoring, and round progression  
-- 💬 **Private Questions**: Questions sent via DM to prevent spoilers
-- ⏰ **Flexible Timing**: Configurable discussion/voting timers or manual progression
-- 🏆 **Scoring System**: Points for catching imposters or successfully deceiving
-- 🛡️ **Robust Error Handling**: Gracefully handles disconnections and edge cases
+## Requirements
 
-## 🛠 Setup Instructions
+- Python 3.10 or newer recommended
+- A Discord account with permission to add apps to the target server
+- A Discord application and bot token
+- Players who allow direct messages from server members
 
-### 1. Clone the Repo
+## Discord application setup
+
+### 1. Open or create an application
+
+1. Open the [Discord Developer Portal](https://discord.com/developers/applications).
+2. Select the existing Guess the Imposter application. If one does not exist, select **New Application** and create it.
+3. Open the application's **Bot** page. New Discord applications normally have a bot user already.
+4. Under **Token**, copy the existing token if Discord makes it available. Otherwise, select **Reset Token** and securely save the new value.
+
+Treat the bot token like a password. Never share it, paste it into Discord, or commit it to Git. Resetting the token invalidates the previous token, so every running deployment must then be updated.
+
+### 2. Enable the required intent
+
+On the **Bot** page, scroll to **Privileged Gateway Intents** and enable:
+
+- **Server Members Intent**
+
+The bot uses this intent to maintain the guild member cache and detect players leaving during a game. Message Content and Presence intents are not required.
+
+### 3. Configure the installation link
+
+On the application's **Installation** page:
+
+1. Enable **Guild Install** as an installation context.
+2. Select **Discord Provided Link** under Install Link.
+3. Under the Guild Install defaults, add these scopes:
+   - `bot`
+   - `applications.commands`
+4. Request these bot permissions:
+   - **View Channels**
+   - **Send Messages**
+5. If games will be played inside threads, also request **Send Messages in Threads**.
+6. Save the settings and copy the installation link.
+
+Do not request Administrator. The bot does not need moderation, message-history, role-management, or channel-management permissions.
+
+### 4. Invite or reinvite the bot
+
+Open the installation link, choose **Add to server**, select the server, and authorize the app. The person authorizing it must have the server permission required by Discord to manage/install apps.
+
+Kicking the bot only removes it from that server. It does not delete the Discord application or invalidate the bot token, so the same installation link can be used to add it again.
+
+If needed, a manual server-install URL can be constructed by replacing `APPLICATION_ID` with the value from the application's **General Information** page:
+
+```text
+https://discord.com/oauth2/authorize?client_id=APPLICATION_ID&permissions=3072&integration_type=0&scope=bot%20applications.commands
+```
+
+The Application ID is public and is used for the invite. It is different from the secret bot token. No server/guild ID is needed by this project.
+
+## Local installation
+
+### macOS and Linux
+
 ```bash
-git clone https://github.com/yourname/guess-the-imposter-bot.git
-cd guess-the-imposter-bot
+git clone https://github.com/Junith-K/guess-the-imposter.git
+cd guess-the-imposter
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+cp .env.example .env
 ```
 
-### 2. Create a Discord Bot Token
-1. Go to the [Discord Developer Portal](https://discord.com/developers/applications)
-2. Click **"New Application"**
-3. Name your app (e.g., "Guess The Imposter")
-4. In the left sidebar, click **"Bot" > "Add Bot"**
-5. Under **Token**, click **"Copy"** — you'll paste this in `.env`
-6. Enable these **Privileged Gateway Intents**:
-   - **Server Members Intent** (required for member leave detection)
-   - **Message Content Intent** (required for bot functionality)
-7. Go to **OAuth2 > URL Generator**:
-   - Scopes: `bot`, `applications.commands`
-   - Bot Permissions: `Send Messages`, `Read Messages`, `Use Slash Commands`, `Send Messages in Threads`, `Create Private Threads`, `View Channels`
-   - Copy the generated link and open it to **invite the bot** to your server
+### Windows PowerShell
 
-### 3. Get Your Guild ID (for Development)
-1. Enable Developer Mode in Discord (User Settings > Advanced > Developer Mode)
-2. Right-click your server name and select "Copy Server ID"
-3. Use this as your `DEV_GUILD_ID` in the `.env` file
-
-### 4. Configure Environment Variables
-Create a `.env` file in the project root:
-```env
-DISCORD_TOKEN=your_discord_bot_token_here
-ENV=DEV
-DEV_GUILD_ID=your_guild_id_here
+```powershell
+git clone https://github.com/Junith-K/guess-the-imposter.git
+cd guess-the-imposter
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+Copy-Item .env.example .env
 ```
 
-**Environment Variables Explained:**
-- `DISCORD_TOKEN`: Your bot's secret token from the Discord Developer Portal
-- `ENV`: Set to `DEV` for development (commands sync to specific guild) or `PROD` for production (global commands)
-- `DEV_GUILD_ID`: Your Discord server ID (only required for development mode)
+Open `.env` and set the token:
 
-### 5. Install Dependencies
-```bash
-pip install -r requirements.txt
+```dotenv
+DISCORD_TOKEN=your_bot_token_here
 ```
 
-**Dependencies included:**
-- `discord.py` - Discord API wrapper
-- `python-dotenv` - Environment variable loading
-- `Flask` - Keep-alive HTTP server for hosting platforms
+This is the project's only environment variable. Do not add quotes, a `Bot ` prefix, an Application ID, or a server ID to this value.
 
-### 6. Run the Bot
+## Running the bot
+
+With the virtual environment activated, run:
+
 ```bash
 python bot.py
 ```
 
-The bot will automatically:
-- Validate question pairs on startup
-- Sync slash commands (dev: specific guild, prod: globally)
-- Start a keep-alive HTTP server on port 8000
-- Log connection status and command sync results
+A successful startup prints messages similar to:
 
----
+```text
+Synced 9 global commands
+Logged in as Guess the Imposter (ID: ...)
+```
 
-## 📘 Available Commands
+The bot also starts a small health endpoint on port `8000`. Open `http://localhost:8000/` to check the process; it should return `Bot is running.`
+
+In Discord, run `/ping`. The bot should respond with `Pong!`.
+
+The slash commands are synced globally at startup. They are available in every server where the application is installed with the `applications.commands` scope. There is no development guild mode and no `DEV_GUILD_ID` configuration.
+
+## Keeping the bot online
+
+The bot is online only while `python bot.py` is running and connected to Discord. Reinviting it does not start the Python process.
+
+For continuous operation, run it on an always-on computer, virtual machine, container, or Python-capable hosting service. Configure the service with:
+
+- Start command: `python bot.py`
+- Secret environment variable: `DISCORD_TOKEN`
+- Working directory: the repository root
+- Python dependencies: `requirements.txt`
+
+The Flask endpoint is only a health/keep-alive endpoint. It does not host or restart the bot by itself. The current server listens on port `8000`; configure the hosting service accordingly.
+
+## Commands
 
 | Command | Parameters | Description |
-|---------|------------|-------------|
-| `/ping` | - | Test if the bot is online |
-| `/startgame` | `rounds` (1-20, default: 4)<br>`timer` (10-600s, default: 90)<br>`no_vote_timer` (boolean, default: false) | Start a new game session (host only) |
-| `/join` | - | Join the lobby before the game starts |
-| `/start` | - | Begin the game after players join (host only) |
-| `/answer` | `text` (max 500 chars) | Submit your answer to the question |
-| `/vote` | `user` (mention player) | Vote for who you think is the imposter |
-| `/scoreboard` | - | Show current points during the game |
-| `/endgame` | - | Force end the current game (host or players if host left) |
-| `/endround` | `user` (optional mention) | Force end current round, optionally remove a player |
+| --- | --- | --- |
+| `/ping` | None | Check whether the bot is responding |
+| `/startgame` | `rounds`, `timer`, `no_vote_timer` | Create a lobby |
+| `/join` | None | Join the active lobby |
+| `/start` | None | Start the game; host only |
+| `/answer` | `text` | Submit an answer, up to 500 characters |
+| `/vote` | `user` | Vote for another participating player |
+| `/scoreboard` | None | Show current scores |
+| `/endgame` | None | End the game; host only while the host remains |
+| `/endround` | Optional `user` | End voting and optionally remove a player |
 
-### 🔧 Command Details
+`/startgame` options:
 
-**`/startgame` Parameters:**
-- `rounds`: Number of rounds to play (1-20, default: 4)
-- `timer`: Discussion/voting time in seconds (10-600, default: 90)  
-- `no_vote_timer`: If true, rounds continue until all votes are cast (default: false)
+- `rounds`: 1–20; default `4`
+- `timer`: 10–600 seconds; default `90`
+- `no_vote_timer`: when `true`, wait until all remaining players vote
 
-**Host Controls:**
-- Only the game host can use `/start`, `/endgame`, and `/endround`
-- If the host leaves the server, any remaining player can force end the game
-- Host can remove problematic players using `/endround @player`
+## Playing a game
 
-**Player Requirements:**
-- Must be able to receive DMs from the bot (checked when joining)
-- Must remain in the Discord server throughout the game
-- Minimum 3 players required to start/continue
+1. The host runs `/startgame`.
+2. At least three players run `/join`.
+3. The host runs `/start`.
+4. Each player receives a question by DM.
+5. Players submit answers with `/answer` in the server channel.
+6. Once every answer is submitted, the bot reveals the answers and the normal question.
+7. Players discuss and use `/vote` during the voting period.
+8. The bot reveals the imposter, awards points, and starts the next round.
+9. After the final round, the bot displays the leaderboard and winner or winners.
 
----
+Players must allow DMs from server members. The bot tests DM delivery when a player joins and removes players whose round question cannot be delivered.
 
-## 📦 Project Structure
+## Scoring
 
-```
+- A non-imposter who correctly votes for the imposter earns 1 point.
+- The imposter earns 2 points if another player receives the most votes.
+- The imposter earns 2 points when voting ties or no votes are cast.
+- If the imposter receives the unique highest vote count, the imposter is caught and receives no escape points.
+
+## Project structure
+
+```text
 guess-the-imposter/
-├── bot.py                   # Discord bot setup, slash commands, and event handlers
-├── game_manager.py          # Core game logic, state management, and player handling  
-├── questions_custom.py      # Question pairs database (normal + imposter variants)
-├── requirements.txt         # Python dependencies (discord.py, flask, python-dotenv)
-├── .env                     # Environment variables (add to .gitignore)
-├── README.md               # Documentation (this file)
-└── __pycache__/            # Python bytecode cache (auto-generated)
+├── bot.py                 Discord client, commands, events, and health endpoint
+├── game_manager.py        Lobby, rounds, voting, scoring, and cleanup
+├── questions_custom.py    300 normal/imposter question pairs
+├── requirements.txt       Python dependencies
+├── .env.example           Safe environment-variable template
+└── README.md              Setup and usage documentation
 ```
 
-### 📁 File Descriptions
+Active games are stored in memory. Restarting the process ends all current games and resets their scores.
 
-**`bot.py`** (250 lines)
-- Discord bot initialization and configuration
-- All slash command definitions and handlers  
-- Member leave event handling
-- Environment-based command syncing (dev/prod)
-- Keep-alive HTTP server for hosting platforms
+## Troubleshooting
 
-**`game_manager.py`** (440+ lines)
-- `GameManager` class handling all game logic
-- Player management (join, leave, validation)
-- Round progression and state management
-- Question distribution via DMs
-- Voting system with timer/manual control
-- Scoring and leaderboard functionality
-- Comprehensive error handling and edge cases
+### The bot appears offline
 
-**`questions_custom.py`** (300+ lines)
-- 100+ carefully crafted question pairs
-- Format: `{"normal": "question", "imposter": "similar_question"}`
-- Questions designed to be subtly different but related
-- Covers various topics: lifestyle, preferences, habits, etc.
+1. Confirm `python bot.py` or the hosting service is still running.
+2. Check the logs for `Logged in as ...`.
+3. Confirm `.env` exists and contains a current `DISCORD_TOKEN`.
+4. If the token was reset in the Developer Portal, update `.env` or the hosting secret and restart the service.
+5. Confirm **Server Members Intent** is enabled on the application's Bot page.
 
----
+### The bot is online but slash commands are missing
 
-## 👥 Player Requirements & Limitations
+1. Reinstall the app using an installation link containing `bot` and `applications.commands`.
+2. Restart the bot and check for `Synced 9 global commands`.
+3. Check **Server Settings → Integrations** for command restrictions.
+4. Confirm the bot can view the channel where commands are being used.
 
-- **Minimum Players:** 3 players required to start and continue the game
-- **Maximum Players:** No hard limit, but optimal experience with 4-8 players
-- **DM Permissions:** Players must allow DMs from server members (validated when joining)
-- **Server Membership:** Players must remain in the Discord server throughout the game
-- **Answer Limits:** Answers must be 1-500 characters, cannot be empty
-- **Voting Rules:** Cannot vote for yourself, one vote per player per round
+### Commands respond with a permissions error
 
-## 🛡️ Error Handling & Edge Cases
+Ensure the bot role and the specific channel allow **View Channel** and **Send Messages**. Channel overrides can deny permissions even when the server-level role allows them.
 
-The bot gracefully handles various scenarios:
+### Players cannot join
 
-### Player Management
-- **Players Leaving:** Automatic removal from game when members leave the server
-- **DM Failures:** Players unable to receive DMs are automatically removed
-- **Host Departure:** If host leaves, remaining players can force end the game
-- **Insufficient Players:** Game automatically ends if fewer than 3 players remain
+Players must enable direct messages from server members. At least three successfully joined players are required to begin or continue a game.
 
-### Game Integrity
-- **Imposter Leaves:** Round ends immediately, imposter's question is revealed
-- **Duplicate Votes:** Players cannot vote multiple times or vote for themselves
-- **Server Validation:** Continuous validation that players remain in the server
-- **Race Conditions:** Protected against simultaneous timer expiry and vote completion
+## Security notes
 
-### Technical Resilience
-- **Question Validation:** All question pairs validated on startup
-- **Memory Management:** Proper cleanup of game data when games end
-- **Event Coordination:** Robust async event handling for vote synchronization
-- **Graceful Degradation:** Game continues smoothly when players disconnect
-
----
-
-## 📝 How the Game Works
-
-### Game Flow
-1. **🏁 Start a Game:** Host uses `/startgame` with optional parameters (rounds, timer, etc.)
-2. **👥 Join Lobby:** Players use `/join` - bot validates DM permissions and server membership
-3. **▶️ Begin:** Host uses `/start` when ready (minimum 3 players required)
-4. **❓ Question Phase:** Each player receives a question via DM:
-   - Regular players get the "normal" question
-   - One random player (imposter) gets the "imposter" question (slightly different)
-5. **✍️ Answer Phase:** Players submit answers using `/answer` in the server channel
-6. **📋 Reveal Answers:** All answers are displayed with player names
-7. **🧠 Reveal Question:** The normal question is revealed (imposter's question stays secret)
-8. **💬 Discussion Phase:** Players discuss for the set timer duration (or until all votes cast if no timer)
-9. **🗳️ Voting Phase:** Players vote for who they think is the imposter using `/vote @player`
-10. **🏆 Results:** Points awarded, imposter revealed, scores updated
-11. **🔄 Next Round:** Process repeats for the configured number of rounds
-12. **👑 Final Scores:** Leaderboard displayed, winner announced
-
-### Scoring System
-- **🎯 Catch the Imposter:** +1 point for each player who correctly votes for the imposter
-- **😈 Imposter Escapes:** +2 points for the imposter if they avoid being caught
-- **🤝 Tie Votes:** Imposter wins by default and gets +2 points
-- **🚫 No Votes:** Imposter gets +2 points
-
-### Game Mechanics
-- **Random Selection:** Imposter and questions are randomly chosen each round
-- **Question Validation:** All question pairs are validated on bot startup
-- **Real-time Updates:** Players can check `/scoreboard` anytime during the game
-- **Flexible Timing:** Use timer-based voting or wait for all votes with `no_vote_timer=true`
-- **Progress Tracking:** Clear round indicators and remaining time announcements
-
----
-
-## ✅ Features & Technical Highlights
-
-### 🎮 Game Features
-- **📝 300+ Question Pairs:** Diverse, carefully crafted questions with subtle imposter variants
-- **⏰ Flexible Timing:** Configurable discussion timers with countdown reminders or manual progression
-- **🏆 Comprehensive Scoring:** Points for catching imposters, escaping detection, with tie-breaking rules
-- **👑 Host Controls:** Game management, player removal, force ending capabilities
-- **📊 Live Scoreboard:** Real-time score tracking accessible during gameplay
-- **🔄 Multi-Round Support:** 1-20 configurable rounds with automatic progression
-
-### 🛠️ Technical Features
-- **🤖 Robust Async Design:** Proper asyncio usage with event coordination and race condition protection
-- **🔒 Comprehensive Validation:** Input validation, permission checks, and server membership verification
-- **🛡️ Error Resilience:** Graceful handling of player disconnections, DM failures, and edge cases
-- **💾 Clean Memory Management:** Automatic cleanup with callback system preventing memory leaks
-- **📱 Modern Discord Integration:** Slash commands, ephemeral responses, and proper interaction handling
-- **🌐 Hosting Ready:** Built-in keep-alive server for platforms like Replit, Heroku, etc.
-
-### 🔧 Developer Features
-- **🐛 Development Mode:** Guild-specific command syncing for faster testing
-- **📋 Comprehensive Logging:** Detailed startup and runtime logging for debugging
-- **🧪 Question Validation:** Automatic validation of question format and content on startup
-- **♻️ Modular Design:** Clean separation between bot commands and game logic
-- **📚 Well-Documented:** Extensive inline documentation and error messages
-
----
-
-## 🚀 Deployment Options
-
-### Local Development
-```bash
-git clone <repository>
-cd guess-the-imposter
-pip install -r requirements.txt
-# Configure .env file
-python bot.py
-```
-
-### Cloud Hosting
-The bot includes a Flask keep-alive server making it suitable for:
-- **Replit:** Ready to deploy with automatic wake-up
-- **Heroku:** Compatible with buildpacks and dyno management  
-- **Railway:** Simple deployment with environment variables
-- **DigitalOcean Apps:** Container-ready application
-- **AWS/GCP:** Can be containerized or run on compute instances
-
-### Environment Configuration
-- Set `ENV=DEV` for development (faster command sync to specific guild)
-- Set `ENV=PROD` for production (global command deployment)
-- Ensure `DISCORD_TOKEN` is kept secure and never committed to version control
-
----
-
-## 🤝 Contributing
-
-Feel free to contribute by:
-- Adding new question pairs to `questions_custom.py`
-- Improving game mechanics or user experience
-- Enhancing error handling or edge case coverage
-- Optimizing performance or code organization
-- Adding new features like custom game modes
-
----
-
-## 📄 License
-
-This project is open source. Feel free to use, modify, and distribute as needed.
-
----
-
-**Happy deceiving! 🎭**
-
-*Built with ❤️ using Python and discord.py*
+- `.env` is ignored by Git and must remain uncommitted.
+- Commit `.env.example`, but never put a real token in it.
+- Reset the token immediately if it appears in source code, logs, screenshots, or chat messages.
+- Request only the Discord intents and bot permissions documented above.

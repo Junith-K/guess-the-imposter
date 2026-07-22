@@ -9,9 +9,6 @@ from threading import Thread
 
 load_dotenv()
 TOKEN = os.getenv("DISCORD_TOKEN")
-ENV = os.getenv("ENV", "DEV")
-DEV_GUILD_ID = os.getenv("DEV_GUILD_ID")
-DEV_GUILD = discord.Object(id=int(DEV_GUILD_ID))
 
 # Keep-alive HTTP endpoint
 app = Flask('')
@@ -23,18 +20,20 @@ def run():
     app.run(host='0.0.0.0', port=8000)
 
 def keep_alive():
-    t = Thread(target=run)
+    t = Thread(target=run, daemon=True)
     t.start()
-
-keep_alive()
 
 games = {}  # guild_id: GameManager
 
 intents = discord.Intents.default()
-intents.message_content = True
 intents.members = True
 
-bot = commands.Bot(command_prefix="/", intents=intents)
+class ImposterBot(commands.Bot):
+    async def setup_hook(self):
+        synced = await self.tree.sync()
+        print(f"Synced {len(synced)} global commands")
+
+bot = ImposterBot(command_prefix=commands.when_mentioned, intents=intents)
 tree = bot.tree
 
 # Slash Commands
@@ -237,12 +236,6 @@ async def endround(interaction: discord.Interaction, user: discord.Member = None
 @bot.event
 async def on_ready():
     print(f"Logged in as {bot.user} (ID: {bot.user.id})")
-    if ENV == "DEV":
-        synced = await tree.sync(guild=DEV_GUILD)
-        print(f"[DEV] Synced {len(synced)} commands to guild {DEV_GUILD_ID}")
-    else:
-        synced = await tree.sync()
-        print(f"[PROD] Synced {len(synced)} global commands")
 
 @bot.event
 async def on_member_remove(member):
@@ -267,4 +260,7 @@ async def on_member_remove(member):
                 del games[guild_id]
 
 if __name__ == "__main__":
+    if not TOKEN:
+        raise RuntimeError("DISCORD_TOKEN is missing. Add it to your .env file.")
+    keep_alive()
     bot.run(TOKEN)
