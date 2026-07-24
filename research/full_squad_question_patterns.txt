@@ -1,0 +1,808 @@
+# Full Squad question-pattern research
+
+This report represents caption tracks that were inspected in memory. It contains at most one short prompt candidate per source video and does not contain or archive full transcripts.
+Candidates are research notes only. The production question bank should use newly written, paraphrased pairs rather than copying these lines.
+
+Matching channel videos discovered: 663
+Caption tracks inspected: 200
+Clean prompt candidates retained: 109
+
+001. Are you on good terms with her?
+     Title: Who's Faking? Crazy Dating Take
+     Source: https://www.youtube.com/watch?v=PWmPDS6w134
+
+002. [No clean standalone prompt retained]
+     Title: Who's the imposter CHALLENGE 🥤 (smoothie edition)
+     Source: https://www.youtube.com/watch?v=tJ_SSXjMdOM
+
+003. [No clean standalone prompt retained]
+     Title: Who's the imposter CHALLENGE 🥤 (soda edition)
+     Source: https://www.youtube.com/watch?v=AUE068q5WLg
+
+004. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 🦇😈(batman edition)
+     Source: https://www.youtube.com/watch?v=UbFSDixQFDE
+
+005. [No clean standalone prompt retained]
+     Title: Who's the imposter🍦🟡 (Mustard edition)
+     Source: https://www.youtube.com/watch?v=YQ-KIme7oKU
+
+006. What is the worst pet name for a romantic partner?
+     Title: Food Imposter Challenge: The Grossest Food Yet
+     Source: https://www.youtube.com/watch?v=q3YUNVFPQhs
+
+007. [No clean standalone prompt retained]
+     Title: Food imposter CHALLENGE 🥑 (Producers edition)
+     Source: https://www.youtube.com/watch?v=bjvIbgG06po
+
+008. [No clean standalone prompt retained]
+     Title: Food imposter CHALLENGE 🥣 (Cheerios edition)
+     Source: https://www.youtube.com/watch?v=TmlrE6VlPKM
+
+009. [No clean standalone prompt retained]
+     Title: Video imposter CHALLENGE 🪵🧴 (pt. 2)
+     Source: https://www.youtube.com/watch?v=VGLAd-K1evg
+
+010. [No clean standalone prompt retained]
+     Title: Video imposter CHALLENGE 📹 (pt. 1)
+     Source: https://www.youtube.com/watch?v=bsOMH0Na0RU
+
+011. What's the best retail store?
+     Title: The Imposter Thought He Could Get Away With This...
+     Source: https://www.youtube.com/watch?v=Mra8UeMVCQo
+
+012. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 🛌 (virginity edition)
+     Source: https://www.youtube.com/watch?v=h0-eJMzpsUg
+
+013. [No clean standalone prompt retained]
+     Title: Guess the food imposter CHALLENGE 🫐 (blueberries edition)
+     Source: https://www.youtube.com/watch?v=RlraW8J14wY
+
+014. [No clean standalone prompt retained]
+     Title: Guess the food imposter CHALLENGE 🕷️ (spiders edition)
+     Source: https://www.youtube.com/watch?v=rMBV38MtUk8
+
+015. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 🍝🥗 (first date edition)
+     Source: https://www.youtube.com/watch?v=SdPBSwx2Cfk
+
+016. What do you want me to do?
+     Title: Food Imposter Challenge: Someone Actually Threw Up...
+     Source: https://www.youtube.com/watch?v=1DjjD0i3Inw
+
+017. [No clean standalone prompt retained]
+     Title: Time imposter CHALLENGE ⏰
+     Source: https://www.youtube.com/watch?v=UVJf07lg14M
+
+018. [No clean standalone prompt retained]
+     Title: Who’s the imposter CHALLENGE ⚽️ (Soccer edition)
+     Source: https://www.youtube.com/watch?v=OdSrVanFyXc
+
+019. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 🍿😎 (summer movies edition)
+     Source: https://www.youtube.com/watch?v=5-rt3D9vzCw
+
+020. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 🌭🥨 (snack edition)
+     Source: https://www.youtube.com/watch?v=8zeiQ_rg4NU
+
+021. How many HAVE YOU MET OVER 35 that you glazed recently?
+     Title: We ALL Failed This Imposter Challenge...
+     Source: https://www.youtube.com/watch?v=LrY-mimgEkk
+
+022. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 🔮 (dystopian edition)
+     Source: https://www.youtube.com/watch?v=XhdpsAZwRd8
+
+023. How many calories in a 6-in banana?
+     Title: Guess who’s lying CHALLENGE 🔎 (search history edition)
+     Source: https://www.youtube.com/watch?v=yD65d7lcVro
+
+024. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 👾 (video game edition)
+     Source: https://www.youtube.com/watch?v=Dqkd_odwjXM
+
+025. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 🦸‍♂️ (marvel edition)
+     Source: https://www.youtube.com/watch?v=dmB34ZpU2ek
+
+026. What show has gone on for way too long?
+     Title: Who's LYING? Find the Imposter!
+     Source: https://www.youtube.com/watch?v=qhAwVu687So
+
+027. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 🏝️ (Love Island edition)
+     Source: https://www.youtube.com/watch?v=pqvVInGkalQ
+
+028. [No clean standalone prompt retained]
+     Title: Guess the Imposter CHALLENGE 🎬 (Dhar Mann edition)
+     Source: https://www.youtube.com/watch?v=lj4LGvUyV70
+
+029. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 🐜 (starfish edition)
+     Source: https://www.youtube.com/watch?v=baSxLTz_CeI
+
+030. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 🍿 (obsessed edition)
+     Source: https://www.youtube.com/watch?v=Jfb-bT1Fjws
+
+031. Where was the last time you Where should we hang out?
+     Title: This IMPOSTER Challenge Went Too Far...
+     Source: https://www.youtube.com/watch?v=l7RjErMzVUE
+
+032. Why'd you take such a big bite?
+     Title: Guess the food imposter CHALLENGE 🍉 ( watermelon edition )
+     Source: https://www.youtube.com/watch?v=PEMM5p7Yo8M
+
+033. [No clean standalone prompt retained]
+     Title: Guess the food imposter CHALLENGE ( salsa Editon 💃🏼)
+     Source: https://www.youtube.com/watch?v=jI8UeuoVFJA
+
+034. Why would you do that?
+     Title: Guess who’s lying CHALLENGE 😳 ( billionaire edition )
+     Source: https://www.youtube.com/watch?v=dP9qWmnFiek
+
+035. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 ( nostalgia edition )
+     Source: https://www.youtube.com/watch?v=9W-ceraoKQ4
+
+036. What superlative should you have won in high school?
+     Title: Who's the Imposter? (NBA PLAYER EDITION)
+     Source: https://www.youtube.com/watch?v=_bw_ug8p9_k
+
+037. What is the most romantic country on Earth?
+     Title: Guess who’s lying CHALLENGE 😳 ( best vacation spot )
+     Source: https://www.youtube.com/watch?v=HtNadrXuwIc
+
+038. What was your first one?
+     Title: Guess the imposter CHALLENGE 🫣 ( grogu edition )
+     Source: https://www.youtube.com/watch?v=N08X6qtYEpo
+
+039. Which of the producers could you beat in a fight?
+     Title: Guess who’s lying CHALLENGE 😳 ( professional fight )
+     Source: https://www.youtube.com/watch?v=iobhl4hMeY8
+
+040. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 🍎 ( apple sauce edition )
+     Source: https://www.youtube.com/watch?v=EZiPBx0O0Rc
+
+041. What is the most dangerous activity you would do for fun?
+     Title: Who's the Imposter? (Secret Santa Edition)
+     Source: https://www.youtube.com/watch?v=YntA8wj2Nk4
+
+042. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 🥩 ( beef jerky )
+     Source: https://www.youtube.com/watch?v=dVB6NidKeHQ
+
+043. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 🥣 ( Mustard edition )
+     Source: https://www.youtube.com/watch?v=sjNn5_9nPbA
+
+044. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 🧇 ( waffle edition )
+     Source: https://www.youtube.com/watch?v=T2KAqjYFIAY
+
+045. What song are you playing at your funeral?
+     Title: Guess who’s lying CHALLENGE 🫣 ( Funeral edition )
+     Source: https://www.youtube.com/watch?v=-YJL2ZOgHPw
+
+046. What was the most ridiculous argument you've ever had with someone over?
+     Title: Who’s The Imposter? (ft. Botez Sisters)
+     Source: https://www.youtube.com/watch?v=e3WOyPTz1GM
+
+047. What is the longest you can go without Are y'all really this bad?
+     Title: Guess who’s lying CHALLENGE 🫣 ( 🥜 edition )
+     Source: https://www.youtube.com/watch?v=iDACtjv4PJo
+
+048. What are you talking about?
+     Title: Guess who’s lying CHALLENGE 😬🫣 ( stuck in space )
+     Source: https://www.youtube.com/watch?v=QQF0aF05iqs
+
+049. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 🥮( pastry edition )
+     Source: https://www.youtube.com/watch?v=dGqNFy-yryM
+
+050. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 🍞 ( sandwhich edition )
+     Source: https://www.youtube.com/watch?v=CozPc1vV788
+
+051. Would you wear your Superman t-shirt in your normal pants?
+     Title: Who's the Imposter? (You Lose, You Drink)
+     Source: https://www.youtube.com/watch?v=Syie9JY0qkk
+
+052. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 🥐 ( croissant edition )  ￼
+     Source: https://www.youtube.com/watch?v=x59h9S-aa_c
+
+053. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 🍎 ( Bad apples edition)
+     Source: https://www.youtube.com/watch?v=Oh8UA42eX48
+
+054. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 🥤 ( Soy sauce edition )
+     Source: https://www.youtube.com/watch?v=LIn0arKh97g
+
+055. Can you all agree with that?
+     Title: Guess the food IMPOSTER 🫘 ( Jellybean Edition )
+     Source: https://www.youtube.com/watch?v=CjwTAwgKV0c
+
+056. What age should you throw your first party?
+     Title: Full Squad: Guess The Liar (FULL COMPILATION Pt. 2)
+     Source: https://www.youtube.com/watch?v=hqi-7s8cpoo
+
+057. Why did you go Why did you go vertical?
+     Title: Guess the food IMPOSTER 🧁 ( Cupcake edition )
+     Source: https://www.youtube.com/watch?v=FjUF0tizVaA
+
+058. Have you guys ever had pudding before?
+     Title: Guess the food IMPOSTER 🍫 ( chocolate pudding edition )
+     Source: https://www.youtube.com/watch?v=hmfPN-VmTIA
+
+059. When he eats a lot, it's him. Finish it. I really am. Why don't you follow suit?
+     Title: Guess the food IMPOSTER 🍰 ( Twinkie edition )
+     Source: https://www.youtube.com/watch?v=TfLPfJqdvyY
+
+060. Why are you asking me like we're like trying to figure this out together?
+     Title: Guess the food IMPOSTER 🐟 ( Gross fish edition )
+     Source: https://www.youtube.com/watch?v=TMYymj6dzbk
+
+061. How do you guys come up with the skits?
+     Title: Who's the Imposter? (Pointer Brothers Edition)
+     Source: https://www.youtube.com/watch?v=9TY0Qc7QJeM
+
+062. What do I use for protection?
+     Title: The Wildest Imposter PRANK 🤫😂
+     Source: https://www.youtube.com/watch?v=kjlHuznajKE
+
+063. What was your first answer?
+     Title: Guess the imposter CHALLENGE 🤫 ( Splash AD Edition )
+     Source: https://www.youtube.com/watch?v=H_qzLVUb-H4
+
+064. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 💃🏼😂 ( Hot sauce Editon )
+     Source: https://www.youtube.com/watch?v=bimRXI5vyTQ
+
+065. [No clean standalone prompt retained]
+     Title: Guess the food IMPOSTER 🥪 ( BBQ edition )
+     Source: https://www.youtube.com/watch?v=oKooB8xrLZ8
+
+066. Which word would you want to put?
+     Title: Who's Faking It? (Grant Williams Edition)
+     Source: https://www.youtube.com/watch?v=46M7n473ZaA
+
+067. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😂 ( pet name Editon )
+     Source: https://www.youtube.com/watch?v=R3nyRY7bF_g
+
+068. [No clean standalone prompt retained]
+     Title: Guess the imposter CHALLENGE ✍🏼 ( Spider-Man Editon )
+     Source: https://www.youtube.com/watch?v=I9Hle50MBig
+
+069. Why aren't you finishing your cookie?
+     Title: Guess the food IMPOSTER 🐕😂( Dog food edition)
+     Source: https://www.youtube.com/watch?v=vILzPIMzrkM
+
+070. Why are you looking at me?
+     Title: Guess the food IMPOSTER ( hot sauce edition )
+     Source: https://www.youtube.com/watch?v=nllVIm2Inqo
+
+071. What's one word you would use to describe Full Squad?
+     Title: Who's Faking It? (Nashville Hot Wings Edition)
+     Source: https://www.youtube.com/watch?v=ooJ3WVXy-WA
+
+072. What's the best retail store?
+     Title: Guess who’s lying CHALLENGE 🎉😂 ( Worst place for a birthday party )
+     Source: https://www.youtube.com/watch?v=PQDfbbKMfsQ
+
+073. [No clean standalone prompt retained]
+     Title: Guess the imposter CHALLENGE ✍🏼 ( emoji edition )
+     Source: https://www.youtube.com/watch?v=QOZBAuaaxoM
+
+074. How can you taste if it's organic or not?
+     Title: Guess the food IMPOSTER 🍓🍌 ( Strawberry vs olive smoothie )
+     Source: https://www.youtube.com/watch?v=FST_p_ZxWfQ
+
+075. Why do you think they asked for my urine yesterday?
+     Title: Guess the food IMPOSTER 🥑 🤢 ( Guacamole vs Wasabi )
+     Source: https://www.youtube.com/watch?v=mBeWQ9Z7Jhk
+
+076. What did you think about Shador slipping so far down the draft?
+     Title: Who's Faking It? (Sketch Edition)
+     Source: https://www.youtube.com/watch?v=SmvuCR1xqLI
+
+077. What do you want me to do?
+     Title: Guess the food IMPOSTER 🍦🤢 ( mayo vs yogurt )
+     Source: https://www.youtube.com/watch?v=e1bKH1AMYuI
+
+078. [No clean standalone prompt retained]
+     Title: Guess the imposter CHALLENGE 🧍🏻‍♂️✍🏼 ( Minecraft edition )
+     Source: https://www.youtube.com/watch?v=yDSyyqz5VgE
+
+079. Do you want me to tell you?
+     Title: Guess the imposter CHALLENGE ✍🏼🤡 ( pennywise edition )
+     Source: https://www.youtube.com/watch?v=bGhAUVuEsnw
+
+080. [No clean standalone prompt retained]
+     Title: Guess the imposter CHALLENGE 🎩😭 ( president edition )
+     Source: https://www.youtube.com/watch?v=VMpXoYzFY5k
+
+081. What age should you stop going to the club?
+     Title: Full Squad 2025: Guess The Liar (FULL COMPILATION)
+     Source: https://www.youtube.com/watch?v=0n0DuHLtn4E
+
+082. What did you draw for the body?
+     Title: Guess the imposter CHALLENGE ✍🏼😂 ( Pokémon edition )
+     Source: https://www.youtube.com/watch?v=sUVMQ3OI264
+
+083. Which store would you pick to never have to pay again?
+     Title: Guess who’s lying CHALLENGE ( Splash AD )
+     Source: https://www.youtube.com/watch?v=_AkjFYjcD-M
+
+084. What song are you picking?
+     Title: Guess who’s lying CHALLENGE 🎵😂 ( Best song edition )
+     Source: https://www.youtube.com/watch?v=aOgwcAhVyRg
+
+085. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 🧐😂 ( old age… )
+     Source: https://www.youtube.com/watch?v=H6TI5WgB_0M
+
+086. How many urinals away should you stand from someone while peeing?
+     Title: Who’s Faking It? (Lie Detector Edition)
+     Source: https://www.youtube.com/watch?v=B-30Cdj-ZM8
+
+087. Did you just add that to that?
+     Title: Guess the imposter CHALLENGE ✍🏼😳 ( drawing edition )
+     Source: https://www.youtube.com/watch?v=NyS3ZjkwlAY
+
+088. What was the most exciting winter winter Olympic sport?
+     Title: Guess who’s lying CHALLENGE 😳 ( Best olympic sport )
+     Source: https://www.youtube.com/watch?v=KBKnTeBp1jI
+
+089. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳🦧  ( Emoji edition )
+     Source: https://www.youtube.com/watch?v=kknPF4HQE_M
+
+090. What I told you my I told you. I told you. What I say?
+     Title: Guess who’s lying CHALLENGE 🎥🧐 ( TV show edition )
+     Source: https://www.youtube.com/watch?v=EZlKSrDOJXw
+
+091. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Eric Winter RETURNS)
+     Source: https://www.youtube.com/watch?v=thFLlr-VMVE
+
+092. Do you not know what penicillin is?
+     Title: Guess who’s lying CHALLENGE 😳( Best thing to bring to the past )
+     Source: https://www.youtube.com/watch?v=grXYAOdUU20
+
+093. Why are you advocating for him?
+     Title: Who’s the imposter CHALLENGE 😳🎥 ( Best movie of all time )
+     Source: https://www.youtube.com/watch?v=fpf8PWvOPKo
+
+094. Do you guys feel like you have a cult-like following?
+     Title: Guess who’s lying CHALLENGE 😳 ( Biggest fan base edition )
+     Source: https://www.youtube.com/watch?v=HsRu9uCpLAA
+
+095. [No clean standalone prompt retained]
+     Title: Who’s the imposter CHALLENGE 🧊⛸️  ( Olympic edition )
+     Source: https://www.youtube.com/watch?v=aGani8nYTOo
+
+096. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Shaq Edition)
+     Source: https://www.youtube.com/watch?v=pjqvXRx7l5w
+
+097. What's the worst fictional universe to live That IS THE QUESTION. OH, SO IT WAS JUST ME?
+     Title: Guess who’s lying CHALLENGE 🧹🪄 ( worst world to live in )
+     Source: https://www.youtube.com/watch?v=IyeSoIUcqlo
+
+098. What a dumbass. Girl, I want to eat cereal out of your What is the riskiest text you've ever sent?
+     Title: Guess who’s lying CHALLENGE 😳😵‍💫🫣 ( risky edition )
+     Source: https://www.youtube.com/watch?v=bHW1gXdyqZI
+
+099. What's the most disgusting thing in your bathroom?
+     Title: Guess who’s lying CHALLENGE 🚽🧻 ( inanimate objects edition )
+     Source: https://www.youtube.com/watch?v=9EiGAtkRTsI
+
+100. [No clean standalone prompt retained]
+     Title: Guess Who's Lying 👱🏼‍♀️😂 ( Girl for a Day )
+     Source: https://www.youtube.com/watch?v=u7NIuBXUpXY
+
+101. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Mountain Edition)
+     Source: https://www.youtube.com/watch?v=GcaJlphMIrg
+
+102. Why are you dissing someone that doesn't care?
+     Title: Guess who’s lying CHALLENGE 🧐🕵🏻‍♂️ ( DISS TRACK edition )
+     Source: https://www.youtube.com/watch?v=kX3ywLutffw
+
+103. What is the worst place to take your partner on Valentine's Day?
+     Title: Guess who’s lying CHALLENGE 🫣❤️ ( Valentine’s Day edition )
+     Source: https://www.youtube.com/watch?v=Oeb1BmPcAXQ
+
+104. What is the last activity you did?
+     Title: Guess who’s lying CHALLENGE 😳 ( Alien Abduction Edition )
+     Source: https://www.youtube.com/watch?v=leekuWvZNi0
+
+105. What's the best meme you've seen recently?
+     Title: Guess who’s lying CHALLENGE 😳 (Worst Trends Edition)
+     Source: https://www.youtube.com/watch?v=B4AlWTfLH-g
+
+106. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Garrett Clark Edition)
+     Source: https://www.youtube.com/watch?v=5CxJezs0tKk
+
+107. What kind of dreams are you having?
+     Title: Guess who’s lying CHALLENGE 😳 ( biggest scam edition )
+     Source: https://www.youtube.com/watch?v=xfUFVHqWrZg
+
+108. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 ( who’s the most attractive celebrity )
+     Source: https://www.youtube.com/watch?v=lTRzChiDNWM
+
+109. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (Worst Name edition)
+     Source: https://www.youtube.com/watch?v=ltMeHTndONc
+
+110. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (Trends Edition)
+     Source: https://www.youtube.com/watch?v=U2N-uUWX6AA
+
+111. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Zach Justice Edition)
+     Source: https://www.youtube.com/watch?v=IakI0i55dTY
+
+112. What would you win for?
+     Title: Guess who’s lying CHALLENGE 😳 ft. Grant Williams (pt.161)
+     Source: https://www.youtube.com/watch?v=-USdY4XONls
+
+113. Do you not remember the last episode of season?
+     Title: Guess who’s lying CHALLENGE 😳 ft. Grant Williams (pt.160)
+     Source: https://www.youtube.com/watch?v=CurWc35f5Zg
+
+114. What is your least favorite errand to run?
+     Title: Guess who’s lying CHALLENGE 😳 ft. Chris Pratt (pt.2)
+     Source: https://www.youtube.com/watch?v=h5ZcPz3oanw
+
+115. What are you turned on by?
+     Title: Guess who’s lying CHALLENGE 😳 ft. Chris Pratt (pt.1)
+     Source: https://www.youtube.com/watch?v=X_HYLqGm1uQ
+
+116. [No clean standalone prompt retained]
+     Title: Imposter But Loser Faces Their Biggest Fear
+     Source: https://www.youtube.com/watch?v=11_uLYU8tiQ
+
+117. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.158)
+     Source: https://www.youtube.com/watch?v=9JJw7KujwYQ
+
+118. What's the worst thing to do in the snow?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.157)
+     Source: https://www.youtube.com/watch?v=1Z95kFpKwC4
+
+119. Have you ever seen a guy that uh made him play the piano underwater?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.156)
+     Source: https://www.youtube.com/watch?v=qqhwQpVGOlI
+
+120. Is it normal to your PE teacher to also be your doctor?
+     Title: Guess who’s lying CHALLENGE 😳 ft. Grant Williams (pt.155)
+     Source: https://www.youtube.com/watch?v=mFZzMWbgenk
+
+121. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Cinna Edition)
+     Source: https://www.youtube.com/watch?v=QH7FVyjeAZs
+
+122. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 ft. Grant Williams (pt.154)
+     Source: https://www.youtube.com/watch?v=SIGTyqKjPAc
+
+123. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 ft. Grant Williams’s (pt.153)
+     Source: https://www.youtube.com/watch?v=IvI-ZROLIVY
+
+124. Do you see what I look like?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.153)
+     Source: https://www.youtube.com/watch?v=pg5Z0xfgUb8
+
+125. What's a city that I haven't visited that I'd want to visit?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.152)
+     Source: https://www.youtube.com/watch?v=m8G8dOj_pMA
+
+126. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Bradley Martyn Edition)
+     Source: https://www.youtube.com/watch?v=cOY794V-yFI
+
+127. What if you're applying to be a coach for a track star?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.151)
+     Source: https://www.youtube.com/watch?v=Lm6iyxSXmTs
+
+128. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.150)
+     Source: https://www.youtube.com/watch?v=kDhPAAz9BAg
+
+129. Why would you get rid of like the best burger store?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.149)
+     Source: https://www.youtube.com/watch?v=SKNfxLyoljU
+
+130. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.148)
+     Source: https://www.youtube.com/watch?v=PhdIa8xPBdY
+
+131. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Taylor Fritz Edition)
+     Source: https://www.youtube.com/watch?v=xbB2rBO5NeQ
+
+132. Why you want to switch?
+     Title: Guess who's lying CHALLENGE 😳 (pt.147)
+     Source: https://www.youtube.com/watch?v=3Sgb6BwuIkY
+
+133. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.146)
+     Source: https://www.youtube.com/watch?v=EhvF6ZY59-g
+
+134. Why did you phrase it like that?
+     Title: Guess the imposter CHALLENGE 😳( Stranger things edition )
+     Source: https://www.youtube.com/watch?v=9RevDN4aGIk
+
+135. Why'd you put E at the end of mouth?
+     Title: Guess who's lying CHALLENGE 😳 (pt.145)
+     Source: https://www.youtube.com/watch?v=X-J6-UiaThU
+
+136. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Tommy Unold Edition)
+     Source: https://www.youtube.com/watch?v=CTpImYYQgD8
+
+137. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.144)
+     Source: https://www.youtube.com/watch?v=I_V97Z3_kWY
+
+138. What the What answer sand for a first answer?
+     Title: Guess the imposter CHALLENGE 😳 ( Plankton Edition )
+     Source: https://www.youtube.com/watch?v=7l6bseBqHxs
+
+139. How did you slip Avengers?
+     Title: Guess the imposter CHALLENGE 😳
+     Source: https://www.youtube.com/watch?v=XIa-beLk1k0
+
+140. What if you got Who's your first YouTuber you liked?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.143)
+     Source: https://www.youtube.com/watch?v=jiZTY5nOaCo
+
+141. What do you mean how am I cooked?
+     Title: Greatest Imposter Moments of 2024
+     Source: https://www.youtube.com/watch?v=TZjUI-ACr4U
+
+142. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.142)
+     Source: https://www.youtube.com/watch?v=jJmlSyrYhYU
+
+143. [No clean standalone prompt retained]
+     Title: Who’s the imposter CHALLENGE 😳 ( Froste the snowman Editon )
+     Source: https://www.youtube.com/watch?v=Mags5nPDvFQ
+
+144. Why do you think it's me?
+     Title: Guess the imposter CHALLENGE 😳 ( Wicked edition )
+     Source: https://www.youtube.com/watch?v=n6lNjvJgjbo
+
+145. Why don't you give it to people that don't?
+     Title: Guess who's lying CHALLENGE 😳 (pt.141)
+     Source: https://www.youtube.com/watch?v=bdFLb2f0KpM
+
+146. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Trevor Wallace Edition)
+     Source: https://www.youtube.com/watch?v=W8yEpZeAxmI
+
+147. [No clean standalone prompt retained]
+     Title: Guess the imposter CHALLENGE 😳 ( Timothée Chalamet Edition ) ￼
+     Source: https://www.youtube.com/watch?v=fHTTxwTbDGo
+
+148. What would you want for Christmas?
+     Title: Guess who's lying CHALLENGE 😳 (pt.140)
+     Source: https://www.youtube.com/watch?v=DCem2Jjvhkg
+
+149. [No clean standalone prompt retained]
+     Title: Who’s the imposter CHALLENGE 😳 ( gingerbread man edition )
+     Source: https://www.youtube.com/watch?v=VE3YNYSGeYc
+
+150. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.139)
+     Source: https://www.youtube.com/watch?v=GATdF-GU0U4
+
+151. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Sara Saffari Edition)
+     Source: https://www.youtube.com/watch?v=Trd5hcRUMoM
+
+152. [No clean standalone prompt retained]
+     Title: Guess the imposter CHALLENGE ( NYC edition )
+     Source: https://www.youtube.com/watch?v=FsubqgwFPhU
+
+153. [No clean standalone prompt retained]
+     Title: Guess the imposter CHALLENGE 😳 ( eggnog edition )
+     Source: https://www.youtube.com/watch?v=xe9ya1a32lU
+
+154. Have you not seen the Mean Girls?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.138)
+     Source: https://www.youtube.com/watch?v=lRab-Y0H174
+
+155. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.138)
+     Source: https://www.youtube.com/watch?v=Nh8UJwPtRfA
+
+156. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Shizzy Edition)
+     Source: https://www.youtube.com/watch?v=7eZbtlSsVeE
+
+157. Do you mind if we switch seats?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.137)
+     Source: https://www.youtube.com/watch?v=Biy5IEj-JEU
+
+158. What is your worst condiment?
+     Title: Guess who's lying CHALLENGE 😳 (pt.136)
+     Source: https://www.youtube.com/watch?v=zxw0Ezs5CYw
+
+159. What is a niche movie that you love that the other guys would have never heard of?
+     Title: Guess who's lying CHALLENGE 😳 (pt.135)
+     Source: https://www.youtube.com/watch?v=WhapBTZiY0o
+
+160. What's a luxury vehicle you would like to have?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.134)
+     Source: https://www.youtube.com/watch?v=8GaBxmDW6SQ
+
+161. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (bbno$ Edition)
+     Source: https://www.youtube.com/watch?v=Cx_bjT1D7uk
+
+162. What do you tell someone to take a seat on the bus?
+     Title: Guess who's lying CHALLENGE 😳 (pt.133)
+     Source: https://www.youtube.com/watch?v=lMYaI2mJLPM
+
+163. What are you thinking of?
+     Title: Who’s the imposter CHALLENGE 😳 ( Ireland Edition )
+     Source: https://www.youtube.com/watch?v=duWUKlVQvuY
+
+164. [No clean standalone prompt retained]
+     Title: Who's imposter CHALLENGE 😳 ( Ariana Grande Edition )
+     Source: https://www.youtube.com/watch?v=IygzipBdV9c
+
+165. Do you need your significant other for this holiday?
+     Title: Who's the imposter CHALLENGE 😳 ( Black Friday Edition )
+     Source: https://www.youtube.com/watch?v=MZK1G7a00mU
+
+166. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (PUNISHMENT Edition)
+     Source: https://www.youtube.com/watch?v=Sb5GGgYRly0
+
+167. Why'd you put only your mom?
+     Title: Thanksgiving Edition of Guess who's lying CHALLENGE 😳 (pt.132)
+     Source: https://www.youtube.com/watch?v=Sf0pHmeN4FQ
+
+168. What's the worst food at Thanksgiving?
+     Title: Guess who's lying CHALLENGE 😳 (pt.131)
+     Source: https://www.youtube.com/watch?v=9zs_CKsG4As
+
+169. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.130)
+     Source: https://www.youtube.com/watch?v=0p71Lis5_Ac
+
+170. What is the most annoying?
+     Title: Guess who's lying CHALLENGE 😳 (pt.129)
+     Source: https://www.youtube.com/watch?v=qxAi3Y5O2ug
+
+171. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Eric Winter Edition)
+     Source: https://www.youtube.com/watch?v=IG_gGTEj1Fk
+
+172. What sport deserves more attention?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.128) ft. Oliver Bearman
+     Source: https://www.youtube.com/watch?v=3PPcgfxkMPE
+
+173. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (pt.127) ft. Oliver Bearman
+     Source: https://www.youtube.com/watch?v=cx1focwBNyw
+
+174. What is the most overpowered weapon in anime?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.126)
+     Source: https://www.youtube.com/watch?v=whepIwDehwM
+
+175. What's a job that needs to pay more?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.124)
+     Source: https://www.youtube.com/watch?v=3eMkzd3CH3g
+
+176. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Drunk Edition)
+     Source: https://www.youtube.com/watch?v=62HUTHlYfdM
+
+177. What's your body count now?
+     Title: Guess who's lying CHALLENGE (pt.121)
+     Source: https://www.youtube.com/watch?v=PLVjC3tUwKQ
+
+178. How many dates until you can start talking about a relationship?
+     Title: Guess who’s lying CHALLENGE (pt.2) ft.Sydney Thomas
+     Source: https://www.youtube.com/watch?v=aZ13VPJCABE
+
+179. How many cars should you test drive before buying one?
+     Title: Guess who's lying CHALLENGE 😳 (pt.120)
+     Source: https://www.youtube.com/watch?v=au8n6trwRPM
+
+180. When you when you like text them and stuff, you're responding back. On the first date?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.1) ft. Sydney Thomas
+     Source: https://www.youtube.com/watch?v=qyQhA-JtxKo
+
+181. What was the worst advice you ever got?
+     Title: Guess who's lying CHALLENGE 😳 (pt.2) ft. Simu Liu & Craig Robinson
+     Source: https://www.youtube.com/watch?v=8_ri2LJgWaI
+
+182. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳(pt.1) ft. Simu Liu! & Craig Robinson
+     Source: https://www.youtube.com/watch?v=UYgp9c88uIw
+
+183. What was your first answer?
+     Title: Guess the imposter CHALLENGE 😳Smores Edition
+     Source: https://www.youtube.com/watch?v=uKHO9OfuiPE
+
+184. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.119)
+     Source: https://www.youtube.com/watch?v=5kTGX_X_v30
+
+185. [No clean standalone prompt retained]
+     Title: Who's The Imposter? (Hot Wings Edition)
+     Source: https://www.youtube.com/watch?v=HAUmK5Zw0OI
+
+186. What do you mean that's not your word?
+     Title: Guess the imposter CHALLENGE 😳 The Boys Edition
+     Source: https://www.youtube.com/watch?v=JOmjt0PUtdo
+
+187. Why'd you spell them like that?
+     Title: Guess who's lying CHALLENGE 😳 (pt.118)
+     Source: https://www.youtube.com/watch?v=T0AaMRXn-AE
+
+188. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.117)
+     Source: https://www.youtube.com/watch?v=zsO5cmySIqg
+
+189. Do you know what the word?
+     Title: Who’s the Imposter CHALLENGE 😳 Travel Edition
+     Source: https://www.youtube.com/watch?v=OLzMdt9cUVg
+
+190. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.116)
+     Source: https://www.youtube.com/watch?v=opcrkNcub1s
+
+191. How was how was 12 questionable?
+     Title: Guess who's lying CHALLENGE 😳 (pt.115)
+     Source: https://www.youtube.com/watch?v=WoY8NkU4lRY
+
+192. Can you just vote him?
+     Title: Who's the imposter CHALLENGE 😳 Abe Lincoln edition
+     Source: https://www.youtube.com/watch?v=YR4UFFBN2vI
+
+193. What if you're in the afterlife, buddy, and this is all fake?
+     Title: Guess who's lying CHALLENGE 😳 (pt.113)
+     Source: https://www.youtube.com/watch?v=RQjZr_IFmmI
+
+194. How is that going TO HELP YOU?
+     Title: Guess who's lying CHALLENGE 😳 (pt.2) ft. Now You See Me Cast
+     Source: https://www.youtube.com/watch?v=8HZVFUItnVs
+
+195. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.112)
+     Source: https://www.youtube.com/watch?v=r5XmytTXqOo
+
+196. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.1) ft. Now you see me 3 cast
+     Source: https://www.youtube.com/watch?v=bndRxtcfnI0
+
+197. Is it all of you?
+     Title: Guess who's lying CHALLENGE 😳 (pt.1) World Series Edition
+     Source: https://www.youtube.com/watch?v=4CHzYyPKx7o
+
+198. How many alarms do you have on your phone?
+     Title: Guess who's lying CHALLENGE 😳 (pt.111)
+     Source: https://www.youtube.com/watch?v=vwkv3QUlrSA
+
+199. What was your first one?
+     Title: Who's the imposter CHALLENGE (pt.4) Twitchcon Edition
+     Source: https://www.youtube.com/watch?v=JC7aF3tCCEw
+
+200. [No clean standalone prompt retained]
+     Title: Who's the imposter CHALLENGE 😳 (pt.3) Twitchcon Edition
+     Source: https://www.youtube.com/watch?v=BOBRFLtfCFY
