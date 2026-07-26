@@ -8,6 +8,7 @@ A Discord social-deduction game for three or more players. Most players receive 
 - 500 Full-Squad-style normal/imposter question pairs
 - Configurable rounds and voting timers
 - Optional untimed voting
+- Persistent, independent 500-question rotation for each Discord server
 - Automatic scoring and final leaderboard
 - Player, host, DM-failure, and server-leave handling
 - Independent games in multiple Discord servers
@@ -101,7 +102,20 @@ Open `.env` and set the token:
 DISCORD_TOKEN=your_bot_token_here
 ```
 
-This is the project's only environment variable. Do not add quotes, a `Bot ` prefix, an Application ID, or a server ID to this value.
+Do not add quotes, a `Bot ` prefix, an Application ID, or a server ID to this value.
+
+Question rotation is stored automatically in `data/question_rotation.db` for
+local use. For a hosted deployment, configure a durable PostgreSQL database so
+the server-specific decks survive process replacement and redeployment:
+
+```dotenv
+QUESTION_DATABASE_URL=postgresql://user:password@host/database
+```
+
+The common `DATABASE_URL` variable is also recognized. If neither PostgreSQL
+variable is present, `QUESTION_STATE_DB_PATH` can optionally change the local
+SQLite location. A SQLite file only survives hosting redeployments when its
+directory is on a durable volume.
 
 ## Running the bot
 
@@ -170,6 +184,7 @@ For continuous operation, run it on an always-on computer, virtual machine, cont
 
 - Start command: `python bot.py`
 - Secret environment variable: `DISCORD_TOKEN`
+- Secret PostgreSQL URL: `QUESTION_DATABASE_URL` (recommended for durable question rotation)
 - Working directory: the repository root
 - Python dependencies: `requirements.txt`
 
@@ -222,6 +237,7 @@ Players must allow DMs from server members. The bot tests DM delivery when a pla
 guess-the-imposter/
 ├── bot.py                 Discord client, commands, events, and health endpoint
 ├── game_manager.py        Lobby, rounds, voting, scoring, and cleanup
+├── question_rotation.py   Persistent per-server shuffled question decks
 ├── questions_custom.py    All 500 normal/imposter question pairs
 ├── requirements.txt       Python dependencies
 ├── requirements-research.txt
@@ -232,7 +248,10 @@ guess-the-imposter/
 └── README.md              Setup and usage documentation
 ```
 
-Active games are stored in memory. Restarting the process ends all current games and resets their scores.
+Active games and scores are stored in memory, so restarting the process ends
+current games. Question-deck progress is stored separately and survives
+restarts. On hosted deployments, use PostgreSQL or a durable volume if the deck
+must also survive service replacement and redeployment.
 
 ## Troubleshooting
 

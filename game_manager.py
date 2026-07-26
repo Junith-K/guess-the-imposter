@@ -5,9 +5,9 @@ import asyncio
 import discord
 from questions_custom import QUESTION_PAIRS 
 
-def validate_questions():
+def validate_questions(question_pairs=QUESTION_PAIRS):
     """Validate that all question pairs are properly formatted"""
-    for i, pair in enumerate(QUESTION_PAIRS):
+    for i, pair in enumerate(question_pairs):
         if not isinstance(pair, dict) or 'normal' not in pair or 'imposter' not in pair:
             raise ValueError(f"Invalid question pair at index {i}: {pair}")
         if not pair['normal'] or not pair['imposter']:
@@ -18,10 +18,26 @@ def validate_questions():
 validate_questions()
 
 class GameManager:
-    def __init__(self, guild, host, rounds, timer, anonymous, no_vote_timer=False):
+    def __init__(
+        self,
+        guild,
+        host,
+        rounds,
+        timer,
+        anonymous,
+        question_pairs,
+        no_vote_timer=False,
+    ):
+        if len(question_pairs) != rounds:
+            raise ValueError(
+                "A game must receive exactly one reserved question pair per round."
+            )
+        validate_questions(question_pairs)
+
         self.guild = guild
         self.host = host
         self.rounds_total = rounds
+        self.question_pairs = [dict(pair) for pair in question_pairs]
         self.timer = timer
         self.no_vote_timer = no_vote_timer
         self.players = []
@@ -148,8 +164,7 @@ class GameManager:
         self.current_round += 1
         self.answers.clear()
         self.votes.clear()
-        # Check if we have questions available
-        if not QUESTION_PAIRS:
+        if self.current_round > len(self.question_pairs):
             await self.end_game_with_results("No questions available.")
             return
         # Remove players who left the server
@@ -165,7 +180,7 @@ class GameManager:
             return
 
         self.imposter = random.choice(self.players)
-        q_pair = random.choice(QUESTION_PAIRS)
+        q_pair = self.question_for_round(self.current_round)
         self.common_question, self.imposter_question = q_pair["normal"], q_pair["imposter"]
 
         # Send questions via DM
@@ -195,6 +210,12 @@ class GameManager:
             f"Please **don't reveal your question**!\n\n"
             f"Waiting for {len(self.players)} players to submit answers..."
         )
+
+    def question_for_round(self, round_number):
+        """Return the question reserved for a one-based round number."""
+        if round_number < 1 or round_number > len(self.question_pairs):
+            raise IndexError("Round number is outside the reserved question list.")
+        return dict(self.question_pairs[round_number - 1])
 
     async def submit_answer(self, interaction, text):
         if not self.active or self.current_round == 0:
