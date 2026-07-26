@@ -5,9 +5,10 @@ A Discord social-deduction game for three or more players. Most players receive 
 ## Features
 
 - Nine Discord slash commands
-- 200 Full-Squad-style normal/imposter question pairs
+- 500 Full-Squad-style normal/imposter question pairs
 - Configurable rounds and voting timers
 - Optional untimed voting
+- Persistent, independent 500-question rotation for each Discord server
 - Automatic scoring and final leaderboard
 - Player, host, DM-failure, and server-leave handling
 - Independent games in multiple Discord servers
@@ -101,7 +102,20 @@ Open `.env` and set the token:
 DISCORD_TOKEN=your_bot_token_here
 ```
 
-This is the project's only environment variable. Do not add quotes, a `Bot ` prefix, an Application ID, or a server ID to this value.
+Do not add quotes, a `Bot ` prefix, an Application ID, or a server ID to this value.
+
+Question rotation is stored automatically in `data/question_rotation.db` for
+local use. For a hosted deployment, configure a durable PostgreSQL database so
+the server-specific decks survive process replacement and redeployment:
+
+```dotenv
+QUESTION_DATABASE_URL=postgresql://user:password@host/database
+```
+
+The common `DATABASE_URL` variable is also recognized. If neither PostgreSQL
+variable is present, `QUESTION_STATE_DB_PATH` can optionally change the local
+SQLite location. A SQLite file only survives hosting redeployments when its
+directory is on a durable volume.
 
 ## Running the bot
 
@@ -126,10 +140,13 @@ The slash commands are synced globally at startup. They are available in every s
 
 ## Question research
 
-The production bank in `questions_custom.py` contains close adaptations of the
-channel's recurring question formats and pairing mechanic. The wording is not
-a bulk verbatim transcript copy. A separate optional script can inspect
-question patterns from relevant Full Squad uploads:
+The production bank contains 500 close adaptations of the channel's recurring
+question formats and pairing mechanic. All pairs live in the single
+`QUESTION_PAIRS` list in `questions_custom.py` and contain only `normal` and
+`imposter` fields. The wording is not a bulk verbatim transcript copy.
+
+A separate optional script can inspect question patterns from relevant Full
+Squad uploads:
 
 ```bash
 python -m pip install -r requirements-research.txt
@@ -140,10 +157,19 @@ python scripts/research_full_squad_questions.py \
 
 The script searches the channel's Videos and Shorts tabs for imposter, liar,
 and faking-game titles. It inspects English caption tracks in memory and keeps
-at most one short, clean prompt candidate plus the video title and source URL.
-It does not download or archive full transcripts. The resulting text file is a
-research trail, not a question bank; production questions should be newly
-written or substantially paraphrased.
+at most one short, clean prompt candidate plus its timestamp, video title, and
+source URL. It does not download or archive full transcripts. The resulting
+text file is a research trail, not a question bank; production questions
+should be newly written or substantially paraphrased.
+
+To research another batch without repeating videos from an earlier report:
+
+```bash
+python scripts/research_full_squad_questions.py \
+  --max-videos 300 \
+  --exclude-report research/full_squad_question_patterns.txt \
+  --output research/full_squad_question_patterns_300_more.txt
+```
 
 YouTube can occasionally reject or rate-limit individual caption requests.
 Those videos are skipped, and the script continues until it has inspected the
@@ -158,6 +184,7 @@ For continuous operation, run it on an always-on computer, virtual machine, cont
 
 - Start command: `python bot.py`
 - Secret environment variable: `DISCORD_TOKEN`
+- Secret PostgreSQL URL: `QUESTION_DATABASE_URL` (recommended for durable question rotation)
 - Working directory: the repository root
 - Python dependencies: `requirements.txt`
 
@@ -210,7 +237,8 @@ Players must allow DMs from server members. The bot tests DM delivery when a pla
 guess-the-imposter/
 ├── bot.py                 Discord client, commands, events, and health endpoint
 ├── game_manager.py        Lobby, rounds, voting, scoring, and cleanup
-├── questions_custom.py    200 normal/imposter question pairs
+├── question_rotation.py   Persistent per-server shuffled question decks
+├── questions_custom.py    All 500 normal/imposter question pairs
 ├── requirements.txt       Python dependencies
 ├── requirements-research.txt
 │                            Optional caption-research dependency
@@ -220,7 +248,10 @@ guess-the-imposter/
 └── README.md              Setup and usage documentation
 ```
 
-Active games are stored in memory. Restarting the process ends all current games and resets their scores.
+Active games and scores are stored in memory, so restarting the process ends
+current games. Question-deck progress is stored separately and survives
+restarts. On hosted deployments, use PostgreSQL or a durable volume if the deck
+must also survive service replacement and redeployment.
 
 ## Troubleshooting
 

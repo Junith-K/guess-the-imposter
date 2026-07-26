@@ -25,6 +25,12 @@ Thumbs.db
 # Logs
 *.log
 
+# Local question-rotation database
+data/
+*.db
+*.db-shm
+*.db-wal
+
 # Pytest cache
 .pytest_cache/
 

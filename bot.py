@@ -1,14 +1,20 @@
+import asyncio
 import discord
 from discord.ext import commands
 from discord import app_commands
+import logging
 import os
 from dotenv import load_dotenv
 from game_manager import GameManager
+from question_rotation import create_question_rotation
+from questions_custom import QUESTION_PAIRS
 from flask import Flask
 from threading import Thread
 
 load_dotenv()
 TOKEN = os.getenv("DISCORD_TOKEN")
+logger = logging.getLogger(__name__)
+question_rotation = create_question_rotation(QUESTION_PAIRS)
 
 # Keep-alive HTTP endpoint
 app = Flask('')
@@ -66,24 +72,51 @@ async def startgame(interaction: discord.Interaction, rounds: int = 4, timer: in
     if not interaction.channel.permissions_for(interaction.guild.me).send_messages:
         await interaction.response.send_message("I don't have permission to send messages in this channel.", ephemeral=True)
         return
-    
-    # Check if host can receive DMs
+
+    # Acknowledge the command before DM and database network calls. Discord
+    # invalidates interactions that do not receive an initial response quickly.
+    await interaction.response.defer(thinking=True)
+
+    # Check if host can receive DMs before reserving this game's questions.
     try:
         await interaction.user.send("Game creation test - you can safely ignore this message.")
-        # If DM succeeds, create the game
-        game = GameManager(guild=interaction.guild, host=interaction.user, rounds=rounds, timer=timer, anonymous=None, no_vote_timer=no_vote_timer)
-        games[guild_id] = game
-        
-        # Set up cleanup callback
-        async def cleanup_callback():
-            if guild_id in games:
-                del games[guild_id]
-        game._cleanup_callback = cleanup_callback
-        
-        await game.start_lobby(interaction)
     except Exception:
-        await interaction.response.send_message("I can't DM you. Please enable DMs from server members to host a game.", ephemeral=True)
+        await interaction.edit_original_response(
+            content="I can't DM you. Please enable DMs from server members to host a game."
+        )
         return
+
+    try:
+        reserved_questions = await asyncio.to_thread(
+            question_rotation.reserve,
+            guild_id,
+            rounds,
+        )
+    except Exception:
+        logger.exception("Could not reserve questions for guild %s", guild_id)
+        await interaction.edit_original_response(
+            content="I couldn't prepare this server's question rotation. Please try again shortly."
+        )
+        return
+
+    game = GameManager(
+        guild=interaction.guild,
+        host=interaction.user,
+        rounds=rounds,
+        timer=timer,
+        anonymous=None,
+        question_pairs=reserved_questions,
+        no_vote_timer=no_vote_timer,
+    )
+    games[guild_id] = game
+
+    # Set up cleanup callback
+    async def cleanup_callback():
+        if guild_id in games:
+            del games[guild_id]
+    game.set_cleanup_callback(cleanup_callback)
+
+    await game.start_lobby(interaction)
 
 @tree.command(name="join", description="Join the game session")
 async def join(interaction: discord.Interaction):

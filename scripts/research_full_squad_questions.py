@@ -6,7 +6,7 @@ The script:
 2. Keeps titles related to imposter/liar/faking games.
 3. Reads English caption data in memory.
 4. Selects at most one short question prompt from each video.
-5. Writes the prompt, title, and source URL to a text report.
+5. Writes the prompt, timestamp, title, and source URL to a text report.
 
 Raw captions are never written to disk.
 """
@@ -86,6 +86,7 @@ class Video:
 class Finding:
     video: Video
     question: str | None
+    timestamp_seconds: int | None
 
 
 def parse_args() -> argparse.Namespace:
@@ -93,6 +94,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--channel", default=DEFAULT_CHANNEL)
     parser.add_argument("--max-videos", type=int, default=200)
     parser.add_argument("--workers", type=int, default=3)
+    parser.add_argument(
+        "--exclude-report",
+        type=Path,
+        help="Skip video IDs already present in an earlier research report.",
+    )
     parser.add_argument(
         "--output",
         type=Path,
@@ -182,16 +188,23 @@ def caption_track(info: dict[str, Any]) -> dict[str, Any] | None:
     return None
 
 
-def json3_text(payload: dict[str, Any]) -> str:
+def json3_text(payload: dict[str, Any]) -> tuple[str, list[tuple[int, int, int]]]:
     chunks: list[str] = []
+    spans: list[tuple[int, int, int]] = []
+    offset = 0
     for event in payload.get("events") or []:
         text = "".join(
             segment.get("utf8", "") for segment in event.get("segs") or []
         )
         text = text.replace("\n", " ").strip()
         if text:
+            if chunks:
+                offset += 1
+            start = offset
             chunks.append(text)
-    return " ".join(chunks)
+            offset += len(text)
+            spans.append((start, offset, int(event.get("tStartMs", 0)) // 1000))
+    return " ".join(chunks), spans
 
 
 def normalize_question(question: str) -> str:
@@ -244,16 +257,38 @@ def question_score(question: str, full_text: str) -> int:
     return score
 
 
-def extract_question(text: str) -> str | None:
-    text = re.sub(r"\s+", " ", text).strip()
-    candidates: list[tuple[int, int, str]] = []
+def timestamp_for_offset(
+    offset: int, spans: list[tuple[int, int, int]]
+) -> int | None:
+    for start, end, timestamp in spans:
+        if start <= offset < end:
+            return timestamp
+    earlier = [timestamp for start, _, timestamp in spans if start <= offset]
+    return earlier[-1] if earlier else None
+
+
+def extract_question(
+    text: str, spans: list[tuple[int, int, int]]
+) -> tuple[str | None, int | None]:
+    # Preserve character offsets so a matched prompt maps back to the correct
+    # caption event and timestamp.
+    text = text.strip()
+    candidates: list[tuple[int, int, str, int | None]] = []
     for index, match in enumerate(QUESTION_PATTERN.finditer(text)):
         question = normalize_question(match.group(1))
-        candidates.append((question_score(question, text), -index, question))
+        candidates.append(
+            (
+                question_score(question, text),
+                -index,
+                question,
+                timestamp_for_offset(match.start(1), spans),
+            )
+        )
     candidates = [candidate for candidate in candidates if candidate[0] >= 3]
     if not candidates:
-        return None
-    return max(candidates)[2]
+        return None, None
+    best = max(candidates)
+    return best[2], best[3]
 
 
 def research_video(video: Video) -> Finding | None:
@@ -267,7 +302,13 @@ def research_video(video: Video) -> Finding | None:
             return None
         response = ydl.urlopen(track["url"])
         payload = json.loads(response.read().decode("utf-8"))
-    return Finding(video=video, question=extract_question(json3_text(payload)))
+    text, spans = json3_text(payload)
+    question, timestamp = extract_question(text, spans)
+    return Finding(
+        video=video,
+        question=question,
+        timestamp_seconds=timestamp,
+    )
 
 
 def safely_research_video(video: Video) -> Finding | None:
@@ -337,11 +378,15 @@ def write_report(
         "",
     ]
     for index, finding in enumerate(findings, start=1):
+        timestamp = finding.timestamp_seconds or 0
+        minutes, seconds = divmod(timestamp, 60)
+        source_url = f"{finding.video.url}&t={timestamp}s"
         lines.extend(
             [
                 f"{index:03d}. {finding.question or '[No clean standalone prompt retained]'}",
                 f"     Title: {finding.video.title}",
-                f"     Source: {finding.video.url}",
+                f"     Timestamp: {minutes:02d}:{seconds:02d}",
+                f"     Source: {source_url}",
                 "",
             ]
         )
@@ -353,6 +398,18 @@ def main() -> int:
     if args.max_videos < 1:
         raise SystemExit("--max-videos must be at least 1")
     videos = enumerate_videos(args.channel)
+    if args.exclude_report and args.exclude_report.exists():
+        excluded_ids = set(
+            re.findall(
+                r"youtube\.com/watch\?v=([A-Za-z0-9_-]{11})",
+                args.exclude_report.read_text(encoding="utf-8"),
+            )
+        )
+        videos = [video for video in videos if video.video_id not in excluded_ids]
+        print(
+            f"excluded {len(excluded_ids)} previously researched videos",
+            file=sys.stderr,
+        )
     print(f"discovered {len(videos)} matching videos", file=sys.stderr)
     findings = collect_findings(videos, args.max_videos, args.workers)
     write_report(args.output, findings, len(videos))
