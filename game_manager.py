@@ -58,12 +58,16 @@ class GameManager:
     async def start_lobby(self, interaction):
         self.channel = interaction.channel
         timer_info = f"Timer: {self.timer}s" if not self.no_vote_timer else "No timer (unlimited voting time)"
-        await interaction.response.send_message(
+        message = (
             f"A new game of **Guess the Imposter** has started!\n"
             f"Type `/join` to participate.\n"
             f"Rounds: {self.rounds_total} | {timer_info}\n"
             f"The host must run `/start` to begin once enough players join."
         )
+        if interaction.response.is_done():
+            await interaction.edit_original_response(content=message)
+        else:
+            await interaction.response.send_message(message)
 
     async def add_player(self, interaction):
         try:

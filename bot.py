@@ -1,3 +1,4 @@
+import asyncio
 import discord
 from discord.ext import commands
 from discord import app_commands
@@ -71,21 +72,30 @@ async def startgame(interaction: discord.Interaction, rounds: int = 4, timer: in
     if not interaction.channel.permissions_for(interaction.guild.me).send_messages:
         await interaction.response.send_message("I don't have permission to send messages in this channel.", ephemeral=True)
         return
-    
+
+    # Acknowledge the command before DM and database network calls. Discord
+    # invalidates interactions that do not receive an initial response quickly.
+    await interaction.response.defer(thinking=True)
+
     # Check if host can receive DMs before reserving this game's questions.
     try:
         await interaction.user.send("Game creation test - you can safely ignore this message.")
     except Exception:
-        await interaction.response.send_message("I can't DM you. Please enable DMs from server members to host a game.", ephemeral=True)
+        await interaction.edit_original_response(
+            content="I can't DM you. Please enable DMs from server members to host a game."
+        )
         return
 
     try:
-        reserved_questions = question_rotation.reserve(guild_id, rounds)
+        reserved_questions = await asyncio.to_thread(
+            question_rotation.reserve,
+            guild_id,
+            rounds,
+        )
     except Exception:
         logger.exception("Could not reserve questions for guild %s", guild_id)
-        await interaction.response.send_message(
-            "I couldn't prepare this server's question rotation. Please try again shortly.",
-            ephemeral=True,
+        await interaction.edit_original_response(
+            content="I couldn't prepare this server's question rotation. Please try again shortly."
         )
         return
 
