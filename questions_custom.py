@@ -5,6 +5,9 @@ the caption research. They deliberately use asymmetric questions that can
 still produce answers from the same domain.
 """
 
+from questions_additional import ADDITIONAL_QUESTION_PAIRS
+
+
 QUESTION_PAIRS = [
     # Sharp opinions and rankings
     {"normal": "What is the worst nickname for a romantic partner?", "imposter": "What is the worst name to give a cat?"},
@@ -226,3 +229,5 @@ QUESTION_PAIRS = [
     {"normal": "What is the worst thing to realise after leaving home?", "imposter": "What is the worst thing to realise after boarding a flight?"},
     {"normal": "What harmless opinion could start a huge argument?", "imposter": "What serious topic do people treat far too casually?"},
 ]
+
+QUESTION_PAIRS.extend(ADDITIONAL_QUESTION_PAIRS)

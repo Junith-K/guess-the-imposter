@@ -1,0 +1,1508 @@
+# Full Squad question-pattern research
+
+This report represents caption tracks that were inspected in memory. It contains at most one short prompt candidate per source video and does not contain or archive full transcripts.
+Candidates are research notes only. The production question bank should use newly written, paraphrased pairs rather than copying these lines.
+
+Matching channel videos discovered: 466
+Caption tracks inspected: 300
+Clean prompt candidates retained: 139
+
+001. [No clean standalone prompt retained]
+     Title: We Got a Chef for FOOD IMPOSTER (ft. QCP)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=3kOj5CVpltw&t=0s
+
+002. [No clean standalone prompt retained]
+     Title: Who's the Food Imposter CHALLENGE 🥗 (ft QCP) pt. 2
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=SzhulkTKSgo&t=0s
+
+003. [No clean standalone prompt retained]
+     Title: Who's the Food imposter CHALLENGE 🍝 (ft. QCP)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=-KsrV6esPjU&t=0s
+
+004. [No clean standalone prompt retained]
+     Title: Who’s the Imposter? (Black Person Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=bvAC8cVCIe0&t=0s
+
+005. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.2) Twitchcon Edition
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Q4QxqZDvEDo&t=0s
+
+006. [No clean standalone prompt retained]
+     Title: Who's the imposter CHALLENGE 😳 (pt.1) Twitchcon edition
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=GIQc16TUVuo&t=0s
+
+007. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (PT.110)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=ZGVa27M50Eo&t=0s
+
+008. Do you think it has to eat you or something?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.109)
+     Timestamp: 00:48
+     Source: https://www.youtube.com/watch?v=-44E_Kt98l8&t=48s
+
+009. How many minority friends do you have?
+     Title: Guess who's lying CHALLENGE 😳(pt.108)
+     Timestamp: 00:04
+     Source: https://www.youtube.com/watch?v=SKN4VgrJvTg&t=4s
+
+010. Why would you guys do that?
+     Title: Guess who's lying CHALLENGE 😳 (pt.107)
+     Timestamp: 01:56
+     Source: https://www.youtube.com/watch?v=OsjXNA1pWmo&t=116s
+
+011. What is the worst thing you can say when breaking up with someone?
+     Title: Guess who's lying CHALLENGE 😳 (pt.106)
+     Timestamp: 01:59
+     Source: https://www.youtube.com/watch?v=qSeEdg5Cnrg&t=119s
+
+012. [No clean standalone prompt retained]
+     Title: Guess who's faking it CHALLENGE 😳 (pt.105)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=fW5_KcPVBVg&t=0s
+
+013. What is the dumbest thing a friend has ever gotten mad over?
+     Title: Guess who's lying CHALLENGE 😳 (pt.7) Fail Edition
+     Timestamp: 00:19
+     Source: https://www.youtube.com/watch?v=WGEqBbXwLGo&t=19s
+
+014. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE (pt.104)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=C7oHijKG5ak&t=0s
+
+015. What was the first R-rated movie you ever watched?
+     Title: Guess who's lying CHALLENGE (pt.103)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=xX1eJ42vvm8&t=0s
+
+016. What song would you show to aliens to scare them off?
+     Title: Guess who's lying CHALLENGE 😳 (pt.2) ft. The Rose
+     Timestamp: 02:21
+     Source: https://www.youtube.com/watch?v=l_0EYyFsdI8&t=141s
+
+017. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳  ft. The Rose (pt.1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=x_4aZGD-ajo&t=0s
+
+018. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.1) ft. Madeline petsch
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=FGeakGj7owQ&t=0s
+
+019. Could you even walk at three?
+     Title: Guess who's lying CHALLENGE 😳 (pt.2) ft. Madeline Petsch
+     Timestamp: 01:59
+     Source: https://www.youtube.com/watch?v=25cT6-CL3sg&t=119s
+
+020. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.1) ft. Madeline Petsch
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=zL7MVQNGD3w&t=0s
+
+021. [No clean standalone prompt retained]
+     Title: Who’s the imposter CHALLENGE 😳 (pt.13)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=sbl3QqzJ5-g&t=0s
+
+022. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 ( Chad powers ) pt.2
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=YKMOE3LWBn8&t=0s
+
+023. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 ( Chad Powers ) pt.1
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=VdKt5SFy70w&t=0s
+
+024. Why do you root for Syndrome?
+     Title: Guess who's lying CHALLENGE 😳(ft. GEN V) pt.3
+     Timestamp: 00:42
+     Source: https://www.youtube.com/watch?v=JTeWf8pZ0b0&t=42s
+
+025. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 😳(ft. GEN V) pt.2
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=uGmxlozx6rc&t=0s
+
+026. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳(ft. GEN V) pt.1
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=jXWlTql8s5w&t=0s
+
+027. What do you know about being a CEO?
+     Title: Guess who's lying CHALLENGE 😳 (pt.102)
+     Timestamp: 01:06
+     Source: https://www.youtube.com/watch?v=6EOAGlOMRJk&t=66s
+
+028. What are you doing with a reclining chair?
+     Title: Guess who's lying CHALLENGE 😳 (pt.101)
+     Timestamp: 00:16
+     Source: https://www.youtube.com/watch?v=33bxTrLlf1k&t=16s
+
+029. What's the craziest thing you've ever gooned to?
+     Title: Guess who's lying CHALLENGE 😳 (Punishment Edition)
+     Timestamp: 00:10
+     Source: https://www.youtube.com/watch?v=C4bCSrAgI0o&t=10s
+
+030. [No clean standalone prompt retained]
+     Title: Who's the imposter CHALLENGE 😳 (Sweden Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=_vYujeijBb8&t=0s
+
+031. What would you do if someone offered you broccoli?
+     Title: Guess who's lying CHALLENGE 😳 (ft. Jeremiah Brown pt.3)
+     Timestamp: 02:28
+     Source: https://www.youtube.com/watch?v=ZVKi0AwefJM&t=148s
+
+032. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (ft. Jeremiah Brown pt.2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Du88hJyvnVA&t=0s
+
+033. How much did your first car cost?
+     Title: Guess who's lying CHALLENGE 😳 (pt.100)
+     Timestamp: 02:46
+     Source: https://www.youtube.com/watch?v=uTFWACKahDQ&t=166s
+
+034. [No clean standalone prompt retained]
+     Title: Who's the imposter CHALLENGE 😳 (ft. Jeremiah Brown pt.1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=bArZ1Vz83vY&t=0s
+
+035. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE (pt.2) ft. Botez sisters
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=y2Zf1RKgj-E&t=0s
+
+036. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.1) ft. Botez sisters
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=sTmZLO8oBYM&t=0s
+
+037. Why would you say she after I said short hair?
+     Title: Who's the imposter CHALLENGE 😳 (pt.12)
+     Timestamp: 00:28
+     Source: https://www.youtube.com/watch?v=-g58wlgjHJg&t=28s
+
+038. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.99)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=hTyHCtvJj-0&t=0s
+
+039. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE (pt.98)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=p94jd3w7IO8&t=0s
+
+040. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.97)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=HLXwtG5CcOI&t=0s
+
+041. [No clean standalone prompt retained]
+     Title: Who’s the imposter CHALLENGE 😳 (pt.1) ft. Mark Tuan
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Q4ocL5OA7s0&t=0s
+
+042. How hungry is your dog?
+     Title: Guess who's lying CHALLENGE (pt.2) ft. Mark Tuan
+     Timestamp: 01:14
+     Source: https://www.youtube.com/watch?v=DZDgUxTbj18&t=74s
+
+043. How many friends should you bring to an amusement park with you?
+     Title: Guess who's lying CHALLENGE (pt.1) ft. Mark Tuan
+     Timestamp: 02:49
+     Source: https://www.youtube.com/watch?v=7KhhAys3pv8&t=169s
+
+044. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.2) ft. MexicanOT
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Z_dGyQSTGsE&t=0s
+
+045. Who's the best go friend in Fool Squad?
+     Title: Guess who's lying CHALLENGE 😳 (pt.96)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=rEi-lObgcOQ&t=0s
+
+046. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.95)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Ci-DnJq-epU&t=0s
+
+047. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 ft. MexicanOT (pt.2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=46qzHZSAA2g&t=0s
+
+048. Do you think he could have put America though?
+     Title: Guess who's lying CHALLENGE 😳 (pt.94)
+     Timestamp: 00:57
+     Source: https://www.youtube.com/watch?v=TFmjFb423Qk&t=57s
+
+049. How are you going to carry your bed with zero people?
+     Title: Guess who's lying CHALLENGE 😳 (pt.94)
+     Timestamp: 00:16
+     Source: https://www.youtube.com/watch?v=1F_g2zMNLhk&t=16s
+
+050. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.93)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=jP0SPMSJf2A&t=0s
+
+051. What What was your question?
+     Title: Guess who's lying CHALLENGE 😳 (pt.92)
+     Timestamp: 01:39
+     Source: https://www.youtube.com/watch?v=9ebPiXclzDM&t=99s
+
+052. [No clean standalone prompt retained]
+     Title: Who's the IMPOSTER 😳 ft. Upload cast (pt.1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=7ZU0Dujz7ek&t=0s
+
+053. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 ft. MexicanOT (pt.1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=isFpLnDT86w&t=0s
+
+054. Why did you go so low?
+     Title: Guess who's lying CHALLENGE 😳 (pt.91)
+     Timestamp: 01:18
+     Source: https://www.youtube.com/watch?v=2DazQgfzAL8&t=78s
+
+055. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.90)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=ib_iF_mtgIw&t=0s
+
+056. What do you want me to do?
+     Title: Guess who's lying CHALLENGE 😳 (PT.89)
+     Timestamp: 02:01
+     Source: https://www.youtube.com/watch?v=USvwNljzwFg&t=121s
+
+057. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.88)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=t9UN9BfrPbo&t=0s
+
+058. Is a cell of the mitochondria or do you think it's not?
+     Title: Guess who’s lying CHALLENGE 😳 IKEA edition (pt.1)
+     Timestamp: 01:50
+     Source: https://www.youtube.com/watch?v=DBzYpz9wEY0&t=110s
+
+059. What do you mean by that, George?
+     Title: Guess who's lying CHALLENGE (pt.87)
+     Timestamp: 00:28
+     Source: https://www.youtube.com/watch?v=Vhe08x3OpBk&t=28s
+
+060. When you took S on a date, you kissed her on the first date?
+     Title: Guess who's lying CHALLENGE (pt.86)
+     Timestamp: 00:20
+     Source: https://www.youtube.com/watch?v=MY7mh0MsXTo&t=20s
+
+061. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.85)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=iqLOUjUkDLo&t=0s
+
+062. What is your go-to drink at a bar?
+     Title: Guess who's lying CHALLENGE 😳 (pt.84)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=f9Cne8McIM4&t=0s
+
+063. [No clean standalone prompt retained]
+     Title: Guess the imposter CHALLENGE 😳( rockstar edition ) pt.2
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=G6UMlscAg8U&t=0s
+
+064. [No clean standalone prompt retained]
+     Title: Guess the imposter CHALLENGE 😳 ( rockstar edition) pt.2
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Gq_8hJHTZRU&t=0s
+
+065. What was the first thing you watched?
+     Title: Guess who's lying CHALLENGE 😳 (pt.83)
+     Timestamp: 01:45
+     Source: https://www.youtube.com/watch?v=2JZe5sxuB_0&t=105s
+
+066. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 (pt.82)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=D02Y5y1Di54&t=0s
+
+067. What do you mean you're going to drop hair follicles?
+     Title: Guess who's lying CHALLENGE 😳 (pt.81)
+     Timestamp: 00:33
+     Source: https://www.youtube.com/watch?v=AmZPn18BGYY&t=33s
+
+068. What was the most important?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.80)
+     Timestamp: 00:53
+     Source: https://www.youtube.com/watch?v=p2shwmz0fmk&t=53s
+
+069. [No clean standalone prompt retained]
+     Title: Guess the imposter CHALLENGE 😳 ( rockstar edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=b0yiAq6U3jc&t=0s
+
+070. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.79)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=X0MAcbJmQUU&t=0s
+
+071. What do you level up charisma?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.78)
+     Timestamp: 00:32
+     Source: https://www.youtube.com/watch?v=iEVMMWOlBXE&t=32s
+
+072. What is the most underrated object?
+     Title: Guess who's lying CHALLENGE 😳 (pt.77)
+     Timestamp: 00:43
+     Source: https://www.youtube.com/watch?v=Q6OurXQcobU&t=43s
+
+073. Who's the best driver out of?
+     Title: Guess who's lying CHALLENGE 😳 (pt.76)
+     Timestamp: 01:20
+     Source: https://www.youtube.com/watch?v=CTe_FMeTJ0A&t=80s
+
+074. How do you think he's hitting all these game-winning shots each series?
+     Title: Guess who's lying CHALLENGE 😳 (Pt.75)
+     Timestamp: 00:10
+     Source: https://www.youtube.com/watch?v=LV2anJGZkJM&t=10s
+
+075. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.74)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=aeuwk_u1oY8&t=0s
+
+076. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.73)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=IMF5uiBxSmc&t=0s
+
+077. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.72)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=J_XJ6tyhVWE&t=0s
+
+078. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.71)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=W4tQmM2AgVo&t=0s
+
+079. What's the best line to use when breaking up with someone?
+     Title: Guess who's lying CHALLENGE 😳 Ft. ​⁠@The Pointer Brothers (pt.3)
+     Timestamp: 02:38
+     Source: https://www.youtube.com/watch?v=1jKQTlnpsNQ&t=158s
+
+080. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 Ft. @ThePointerBrothers (pt.2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=MgRCmiHSK5M&t=0s
+
+081. What was one rule you had growing up as a kid?
+     Title: Guess who’s lying CHALLENGE 😳 ft. @The Pointer Brothers (pt.1)
+     Timestamp: 01:19
+     Source: https://www.youtube.com/watch?v=ckXBu4iuaxQ&t=79s
+
+082. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.70)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=iqeihz2gTvk&t=0s
+
+083. What kind of sausage do you use?
+     Title: Guess who's lying CHALLENGE 😳 (pt.69)
+     Timestamp: 01:04
+     Source: https://www.youtube.com/watch?v=jVSGOlRGGao&t=64s
+
+084. What's your favorite type of berry?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.68)
+     Timestamp: 00:04
+     Source: https://www.youtube.com/watch?v=5CMB4mONbmE&t=4s
+
+085. What if it was What if it's actually me and my question was what is his worst nickname?
+     Title: Guess who's lying CHALLENGE 😳 (pt.67)
+     Timestamp: 01:29
+     Source: https://www.youtube.com/watch?v=In4pmAENFT8&t=89s
+
+086. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying: Comic-Con ⚡️ @RockstarEnergy ft. one suspicious Mario 👀🍄#Currents
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=8o8ILIRKz-o&t=0s
+
+087. Do you know how expensive Taco Bell is?
+     Title: Guess who's lying CHALLENGE 😳 (PT.66) ft.Majdk ​⁠@Spectrum
+     Timestamp: 01:09
+     Source: https://www.youtube.com/watch?v=urY0T4CK1ks&t=69s
+
+088. What's the most interesting historical era that you'd visit?
+     Title: Guess who's lying CHALLENGE 😳 (pt.65)
+     Timestamp: 01:52
+     Source: https://www.youtube.com/watch?v=nZc2kWJq-_I&t=112s
+
+089. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.64)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=nkBtExSJND0&t=0s
+
+090. [No clean standalone prompt retained]
+     Title: Guess who’s lying CHALLENGE 😳 ft. KNUT (pt.63)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Xy7OJwlF4FA&t=0s
+
+091. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.62) ft. extra emily and knut
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=GBVfxFmWQL8&t=0s
+
+092. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.61) ft. Emily & Knut
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=or9FTGclC8Q&t=0s
+
+093. [No clean standalone prompt retained]
+     Title: Guess who's lying CHALLENGE 😳 (pt.60)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=hlQQThe83mU&t=0s
+
+094. What's your favorite social media?
+     Title: Guess who’s lying CHALLENGE 😳 (pt.59)
+     Timestamp: 01:21
+     Source: https://www.youtube.com/watch?v=VXvlbs6eO2M&t=81s
+
+095. What is your most irrational childhood fear?
+     Title: Guess who's lying CHALLENGE 😳 (pt.58)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=_o6Hxb6nfT0&t=0s
+
+096. What do you What do you want me to say?
+     Title: Guess who's lying CHALLENGE😳(pt.57)
+     Timestamp: 01:07
+     Source: https://www.youtube.com/watch?v=ex_9bboU1Oo&t=67s
+
+097. Who is the most famous person you've ever met?
+     Title: Guess who's lying CHALLENGE 😳 ft. Majdk ( pt.4 )
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=DZ1hYzjPFVc&t=0s
+
+098. Who would you call first if you got arrested?
+     Title: Guess who’s lying CHALLENGE 😳 ft. Majdk (pt. 2)
+     Timestamp: 00:04
+     Source: https://www.youtube.com/watch?v=LKrHlluvmRA&t=4s
+
+099. What's the grossest habit one of your friends has?
+     Title: Guess who's lying CHALLENGE 😳 ft. Majdk ( pt.1 )
+     Timestamp: 00:18
+     Source: https://www.youtube.com/watch?v=8Azasli8btg&t=18s
+
+100. Have you ever met like a drunk like just some drunk person at the bar?
+     Title: Guess who's lying CHALLENGE 😳 ft. HighLand Bros(pt.4)
+     Timestamp: 02:12
+     Source: https://www.youtube.com/watch?v=txjITMTY1CQ&t=132s
+
+101. Would you just get rid of one of us?
+     Title: Guess who’s lying CHALLENGE 😳 ft. Highland Bros ( pt.3 )
+     Timestamp: 00:27
+     Source: https://www.youtube.com/watch?v=sQ9NhY_G9S4&t=27s
+
+102. What did I choose last time?
+     Title: Guess who’s lying CHALLENGE 😳 ft. Highland Bros ( Pt. 2 )
+     Timestamp: 00:10
+     Source: https://www.youtube.com/watch?v=rhqtudjaSHc&t=10s
+
+103. What's the craziest pet you would own?
+     Title: Guess who’s lying CHALLENGE 😳 (Pt. 56)
+     Timestamp: 02:38
+     Source: https://www.youtube.com/watch?v=M5LaPlQkDj4&t=158s
+
+104. How many songs are in your favorite playlist?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 55)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=K7lvn8QS3lg&t=0s
+
+105. What would you name your dog?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 54)
+     Timestamp: 01:25
+     Source: https://www.youtube.com/watch?v=_TmmoNjZpG4&t=85s
+
+106. What movie makes you cry the most?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 53)
+     Timestamp: 00:03
+     Source: https://www.youtube.com/watch?v=H5j5fEZNjpY&t=3s
+
+107. Did you have a bowl on your head?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 52)
+     Timestamp: 00:49
+     Source: https://www.youtube.com/watch?v=wEWCCpzicvg&t=49s
+
+108. What animal are you irrationally afraid of?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 51)
+     Timestamp: 02:44
+     Source: https://www.youtube.com/watch?v=vEw8xGoKShM&t=164s
+
+109. What happened to you on the street?
+     Title: Guess Who’s Lying CHALLENGE 😳 Fail Edition (Pt. 6)
+     Timestamp: 00:19
+     Source: https://www.youtube.com/watch?v=ef6r7QNz8oU&t=19s
+
+110. What is a little known hobby that very few people know you have?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Grant Williams (Pt. 5)
+     Timestamp: 00:05
+     Source: https://www.youtube.com/watch?v=Ew_zV7pJ7AE&t=5s
+
+111. What would your life story be if Mark Ruffalo is playing?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Grant Williams (Pt. 4)
+     Timestamp: 01:14
+     Source: https://www.youtube.com/watch?v=GT0U3o-Cd9Q&t=74s
+
+112. Have you noticed George hasn't said a single word?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Grant Williams (Pt. 3)
+     Timestamp: 02:24
+     Source: https://www.youtube.com/watch?v=ovNZkPa-QuQ&t=144s
+
+113. How many times have you been seriously injured?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Grant Williams (Pt. 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=BXFQeneu-L4&t=0s
+
+114. How long have you been watching her?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Grant Williams (Pt. 1)
+     Timestamp: 02:22
+     Source: https://www.youtube.com/watch?v=9ZL6TdtbGbw&t=142s
+
+115. What animal would I most not like to be locked in a room with?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Carrie-Anne Moss (Pt. 2)
+     Timestamp: 00:33
+     Source: https://www.youtube.com/watch?v=UmxbZHcR8b0&t=33s
+
+116. Do you guys have a house or you going to buy one?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. OvertimeMeg (Pt. 2)
+     Timestamp: 00:17
+     Source: https://www.youtube.com/watch?v=G4_mqYkWn2g&t=17s
+
+117. What would you do there as a spy though?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Carrie-Anne Moss (Pt. 1)
+     Timestamp: 00:41
+     Source: https://www.youtube.com/watch?v=iKdfOisYNUU&t=41s
+
+118. What question did you get?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. OvertimeMeg (Pt. 1)
+     Timestamp: 01:42
+     Source: https://www.youtube.com/watch?v=89LXm5naQI0&t=102s
+
+119. What celebrity would make the best member of Full Squad?
+     Title: Guess Who’s Lying CHALLENGE 😳 Hot Wing Edition (Pt. 4)
+     Timestamp: 00:02
+     Source: https://www.youtube.com/watch?v=jKKgx_-E0q8&t=2s
+
+120. Why would you want Simone Biles?
+     Title: Guess Who’s Lying CHALLENGE 😳 Hot Wings Edition (Pt. 3)
+     Timestamp: 00:35
+     Source: https://www.youtube.com/watch?v=4MN4iSUVWWk&t=35s
+
+121. How many days could you survive without the internet?
+     Title: Guess Who’s Lying CHALLENGE 😳 Hot Wing Edition (Pt. 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=6cUfyexAgQA&t=0s
+
+122. What's one word you would use to describe full squad?
+     Title: Guess Who’s Lying CHALLENGE 😳 Hot Wing Edition (Pt. 1)
+     Timestamp: 00:03
+     Source: https://www.youtube.com/watch?v=12xrSBbW3XA&t=3s
+
+123. Where are you getting food?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Overtime Megan (Pt. 4)
+     Timestamp: 01:20
+     Source: https://www.youtube.com/watch?v=U23QFn3B7XA&t=80s
+
+124. Have you ever seen when Messi won and they went to the country?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Overtime Meg (Pt. 3)
+     Timestamp: 01:36
+     Source: https://www.youtube.com/watch?v=IKlX_vm7cO8&t=96s
+
+125. Which sport or physical activity do you think you could beat everyone here at?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Overtime Meg (Pt. 2)
+     Timestamp: 00:05
+     Source: https://www.youtube.com/watch?v=tnHNQ9KPSPw&t=5s
+
+126. Do you think his would be lower?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Overtime Megan (Pt. 1)
+     Timestamp: 00:46
+     Source: https://www.youtube.com/watch?v=ExEiReCYly8&t=46s
+
+127. How much money would it take for you to become a furry?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 50)
+     Timestamp: 00:23
+     Source: https://www.youtube.com/watch?v=ofVdGRV9JhU&t=23s
+
+128. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 49)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=dgk-Kb7GH9U&t=0s
+
+129. What is the worst thing about the internet?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Sketch (Pt. 4)
+     Timestamp: 02:36
+     Source: https://www.youtube.com/watch?v=WVm0E3D0108&t=156s
+
+130. What's the funniest thing you've ever seen him do?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Sketch (Pt. 3)
+     Timestamp: 00:59
+     Source: https://www.youtube.com/watch?v=9g0KdUkBVF0&t=59s
+
+131. Why did you put soccer?
+     Title: Guess Who’s Lying CHALLENGE 😳ft. Sketch (Pt. 2)
+     Timestamp: 00:42
+     Source: https://www.youtube.com/watch?v=VywwQOE_LAU&t=42s
+
+132. What is a adjective that describes you?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 48)
+     Timestamp: 01:15
+     Source: https://www.youtube.com/watch?v=FFhPhjJEDbE&t=75s
+
+133. What's the best physical gift to receive from your partner?
+     Title: Guess Who’s Lying CHALLENGE 😳Fail Compilation (Pt. 5)
+     Timestamp: 00:23
+     Source: https://www.youtube.com/watch?v=re8E8AX-sVk&t=23s
+
+134. Have you ever done that?
+     Title: Guess Who’s Lying CHALLENGE 😳 Nashville Edition (Pt. 6)
+     Timestamp: 00:34
+     Source: https://www.youtube.com/watch?v=Y3Tb_0rnSes&t=34s
+
+135. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 Nashville Edition (Pt. 5)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=ItFkl1sVwUA&t=0s
+
+136. Why did you What is Farms?
+     Title: Guess Who’s Lying CHALLENGE 😳 Nashville Edition (Pt. 4)
+     Timestamp: 00:45
+     Source: https://www.youtube.com/watch?v=LHXO8WE7xBc&t=45s
+
+137. Why do you think I got the guitar in the first place?
+     Title: Guess Who’s Lying CHALLENGE 😳 Nashville Edition (Pt. 3)
+     Timestamp: 01:30
+     Source: https://www.youtube.com/watch?v=elCINiIG-wE&t=90s
+
+138. What is the best sense?
+     Title: Guess Who’s Lying CHALLENGE 😳 Nashville Edition (Pt. 2)
+     Timestamp: 00:47
+     Source: https://www.youtube.com/watch?v=TJrDbjH3nIw&t=47s
+
+139. Why would you interpret it that way?
+     Title: Guess Who’s Lying CHALLENGE 😳 Tennessee Edition (Pt. 1)
+     Timestamp: 00:19
+     Source: https://www.youtube.com/watch?v=zBUI33SnE_0&t=19s
+
+140. How many points do you think you could score on your favorite athlete?
+     Title: Guess Who’s Lying CHALLENGE 😳 Miami Edition (Pt. 4)
+     Timestamp: 00:02
+     Source: https://www.youtube.com/watch?v=VJgDM2yzdeI&t=2s
+
+141. Is it really not you?
+     Title: Guess Who’s Lying CHALLENGE 😳 Miami Edition (Pt. 3)
+     Timestamp: 01:48
+     Source: https://www.youtube.com/watch?v=ve3kaEiIfRo&t=108s
+
+142. What's the worst world you could live in?
+     Title: Guess Who’s Lying CHALLENGE 😳 Miami Edition (Pt. 2)
+     Timestamp: 01:09
+     Source: https://www.youtube.com/watch?v=DzFz2XvUVeQ&t=69s
+
+143. What would you ride at the Grand Prix?
+     Title: Guess Who’s Lying CHALLENGE 😳 Miami Edition (Pt. 1)
+     Timestamp: 00:24
+     Source: https://www.youtube.com/watch?v=1h8J5ctYr6Q&t=24s
+
+144. What's the weirdest thing you did as a kid?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 6)
+     Timestamp: 00:09
+     Source: https://www.youtube.com/watch?v=KYNUtJF-574&t=9s
+
+145. What do you mean that's that's okay?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Sketch (Pt. 1)
+     Timestamp: 02:31
+     Source: https://www.youtube.com/watch?v=-aFV0vwmXko&t=151s
+
+146. Who is the most famous person that you've met?
+     Title: Guess Who’s Lying CHALLENGE 😳 Zoo Edition (Pt. 5)
+     Timestamp: 00:03
+     Source: https://www.youtube.com/watch?v=9hiuR-Plq9M&t=3s
+
+147. Who are you protecting, bro?
+     Title: Guess Who’s Lying CHALLENGE 😳 Zoo Edition (Pt. 4)
+     Timestamp: 00:12
+     Source: https://www.youtube.com/watch?v=DXl3icX7kVw&t=12s
+
+148. What's the dumbest reason why you've gotten into a fight?
+     Title: Guess Who’s Lying CHALLENGE 😳 Zoo Edition (Pt. 3)
+     Timestamp: 00:05
+     Source: https://www.youtube.com/watch?v=AYrWxh7hKS4&t=5s
+
+149. How would a monkey be a bad best friend?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 2)
+     Timestamp: 00:46
+     Source: https://www.youtube.com/watch?v=H3RO2m3wzjI&t=46s
+
+150. Could a 100 humans defeat one gorilla?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 1)
+     Timestamp: 00:05
+     Source: https://www.youtube.com/watch?v=lDMMUgP29y0&t=5s
+
+151. What What do you mean after the airplane?
+     Title: Guess Who’s Lying CHALLENGE 😳(Pt. 47)
+     Timestamp: 00:25
+     Source: https://www.youtube.com/watch?v=MQLkDRUfmy0&t=25s
+
+152. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 46)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=1PoUHcZIlik&t=0s
+
+153. What if you could have one superpower?
+     Title: Guess Who’s Lying CHALLENGE 😳ft. Sara Saffari (Pt. 5)
+     Timestamp: 01:47
+     Source: https://www.youtube.com/watch?v=vc7XbR2fFX0&t=107s
+
+154. Are you actually She did, too. What's wrong with you?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Sara Saffari (Pt. 4)
+     Timestamp: 01:46
+     Source: https://www.youtube.com/watch?v=EpUgk-3yqfM&t=106s
+
+155. What do you put on each side?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Sara Saffari (Pt. 3)
+     Timestamp: 01:03
+     Source: https://www.youtube.com/watch?v=mPBzZ7YWTOk&t=63s
+
+156. What kind of letters are you winning then?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Sara Saffari (Pt. 2)
+     Timestamp: 00:17
+     Source: https://www.youtube.com/watch?v=I8cHTRyjoQY&t=17s
+
+157. How many people would show up to your birthday party?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 45)
+     Timestamp: 00:04
+     Source: https://www.youtube.com/watch?v=PYfNqzVdudA&t=4s
+
+158. How are you going to get married if you can't legally drink?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Sara Saffari (Pt. 1)
+     Timestamp: 00:59
+     Source: https://www.youtube.com/watch?v=vDV4pNClQCI&t=59s
+
+159. What age did you receive your first allowance from your parents?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 44)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Erj23Umvrao&t=0s
+
+160. Who do you vote for?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 43)
+     Timestamp: 02:16
+     Source: https://www.youtube.com/watch?v=dcyApN-A-ik&t=136s
+
+161. What video game requires the most skill?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 42)
+     Timestamp: 00:06
+     Source: https://www.youtube.com/watch?v=hPWVLhwMiTg&t=6s
+
+162. Who would be your dream celebrity guest for Full Squad?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 41)
+     Timestamp: 00:07
+     Source: https://www.youtube.com/watch?v=QUQukn_KIlY&t=7s
+
+163. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 40)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=4wvyxyFvE_w&t=0s
+
+164. Why did you put 1.9 instead of two?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 39)
+     Timestamp: 01:08
+     Source: https://www.youtube.com/watch?v=Jjmml_4f4Rs&t=68s
+
+165. What's a song you would never share with your partner?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 38)
+     Timestamp: 00:05
+     Source: https://www.youtube.com/watch?v=uLWwmNviNvM&t=5s
+
+166. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 😳 (Al Pacino Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=fNoVmZfa8ms&t=0s
+
+167. Have you never had their nuggets?
+     Title: Guess The Imposter CHALLENGE 😳 (Fail Edition, Pt. 2)
+     Timestamp: 00:41
+     Source: https://www.youtube.com/watch?v=MysBJwm9AbY&t=41s
+
+168. What is the worst emoji to respond to the FBI with?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 37)
+     Timestamp: 00:09
+     Source: https://www.youtube.com/watch?v=9NXBO2S5M_w&t=9s
+
+169. Why would you want to be Suki?
+     Title: Guess Who's Lying CHALLENGE 😳 (Pt. 36)
+     Timestamp: 00:19
+     Source: https://www.youtube.com/watch?v=DAaKtkyohuE&t=19s
+
+170. Do you know the definition of the word mystical?
+     Title: Guess The Imposter CHALLENGE 😳 (Zelda Edition)
+     Timestamp: 01:04
+     Source: https://www.youtube.com/watch?v=srI2NI-7agE&t=64s
+
+171. What if you get the good ingredients without the fajitas and stuff?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 35)
+     Timestamp: 00:54
+     Source: https://www.youtube.com/watch?v=SgsONVJ-nEg&t=54s
+
+172. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 34)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=AYytM1y3Ux4&t=0s
+
+173. Do you know what the first one is?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 33)
+     Timestamp: 00:26
+     Source: https://www.youtube.com/watch?v=eiJ_HoRTbdY&t=26s
+
+174. Who would you actually choose?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 32)
+     Timestamp: 00:21
+     Source: https://www.youtube.com/watch?v=vK-2o-Ulk3Q&t=21s
+
+175. Which Avatar character would you suck off?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 31)
+     Timestamp: 02:04
+     Source: https://www.youtube.com/watch?v=gpMVLJRZlac&t=124s
+
+176. What's your favorite TV show character?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 30)
+     Timestamp: 01:08
+     Source: https://www.youtube.com/watch?v=9z9dhcXIR4U&t=68s
+
+177. Would you rather be Mr. Krabs or Aaron Joerger?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 29)
+     Timestamp: 01:20
+     Source: https://www.youtube.com/watch?v=IuYcpddAMd8&t=80s
+
+178. Why do you want to be 22?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 28)
+     Timestamp: 00:47
+     Source: https://www.youtube.com/watch?v=Gna921rybEg&t=47s
+
+179. How long should you date a partner before marrying them?
+     Title: Guess Who’s Lying CHALLENGE 😳 Fail Edition (Pt. 4)
+     Timestamp: 01:26
+     Source: https://www.youtube.com/watch?v=k0YEXVf5xDo&t=86s
+
+180. What are you getting married at?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Part 27)
+     Timestamp: 00:57
+     Source: https://www.youtube.com/watch?v=O2djKQ0CuVA&t=57s
+
+181. What's your favorite activity to do alone?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 26)
+     Timestamp: 00:52
+     Source: https://www.youtube.com/watch?v=Day5ZBLuH8E&t=52s
+
+182. Why do you have to be at the bottom?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 25)
+     Timestamp: 00:32
+     Source: https://www.youtube.com/watch?v=cxFAGQVNUZ8&t=32s
+
+183. What is the craziest animal you would eat?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 24)
+     Timestamp: 00:04
+     Source: https://www.youtube.com/watch?v=BXuG1waHC-g&t=4s
+
+184. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 23)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=2idGh2Mco_A&t=0s
+
+185. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 22)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=7eUwk4Fcaxs&t=0s
+
+186. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 21)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=BKSLMhrOf6c&t=0s
+
+187. How many urinals away should you stand from someone while peeing?
+     Title: Guess Who’s Lying CHALLENGE 😳 Polygraph Edition (Pt. 3)
+     Timestamp: 00:04
+     Source: https://www.youtube.com/watch?v=319cnsSOB7Q&t=4s
+
+188. Why would she want to be the same height as yours?
+     Title: Guess Who’s Lying CHALLENGE 😳 Polygraph Edition (Pt. 2)
+     Timestamp: 00:51
+     Source: https://www.youtube.com/watch?v=rOk2lorY3MY&t=51s
+
+189. Why are you Why are you a nine, bro?
+     Title: Guess Who’s Lying CHALLENGE 😳 Polygraph Edition (Pt. 1)
+     Timestamp: 00:20
+     Source: https://www.youtube.com/watch?v=Ny3OAEH43rM&t=20s
+
+190. Do you know Hornswaggle from the WWE?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 20)
+     Timestamp: 00:59
+     Source: https://www.youtube.com/watch?v=nt_sYPg6rU8&t=59s
+
+191. [No clean standalone prompt retained]
+     Title: Guess Who’s Faking It CHALLENGE 😳(Pt. 19)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Pl8yqGOG3kE&t=0s
+
+192. Which animal would you want to exterminate or extinct?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Fail Edition, Pt. 3)
+     Timestamp: 00:36
+     Source: https://www.youtube.com/watch?v=3S_EASFkStw&t=36s
+
+193. How long do you stay in bed after you wake up?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Will Neff & BBNO$ (Pt. 3)
+     Timestamp: 00:06
+     Source: https://www.youtube.com/watch?v=LcT9b1385xM&t=6s
+
+194. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Will Neff & BBNO$ (Pt. 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=_cwuk30vKY0&t=0s
+
+195. Who do you think it is?
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Will Neff & BBNO$ (Pt. 1)
+     Timestamp: 01:06
+     Source: https://www.youtube.com/watch?v=bwzYgMeV11U&t=66s
+
+196. Are you serious right now?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 18)
+     Timestamp: 00:07
+     Source: https://www.youtube.com/watch?v=aCXVJ9b6ZJk&t=7s
+
+197. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Ludwig (Pt. 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=QY1FzjAirDQ&t=0s
+
+198. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 ft. Ludwig (Pt. 1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=ttF9xmIUr9U&t=0s
+
+199. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 17)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=3fQI6UooyJ0&t=0s
+
+200. Which celebrity with a bad rep do you secretly look up to?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 16)
+     Timestamp: 00:03
+     Source: https://www.youtube.com/watch?v=uPtWnT-ZtfM&t=3s
+
+201. What is your go-to karaoke song?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 15)
+     Timestamp: 00:09
+     Source: https://www.youtube.com/watch?v=0aUfj45noNE&t=9s
+
+202. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying FAIL COMPILATION 💀
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Dwvj_LmAYuc&t=0s
+
+203. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 14)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=nC9y7qkDL3o&t=0s
+
+204. [No clean standalone prompt retained]
+     Title: Guess Who’s Faking It 👀 (NBA Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=QGeIRPsa_lE&t=0s
+
+205. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 13)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=YoEEckuBnQ0&t=0s
+
+206. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 12)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=B6DO0-ncSoI&t=0s
+
+207. How do you know that?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 11)
+     Timestamp: 00:59
+     Source: https://www.youtube.com/watch?v=IRDpcL2dWoo&t=59s
+
+208. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 10)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=RQq9tLjOTdg&t=0s
+
+209. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 (Drawing Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=r0rIzj2nEUA&t=0s
+
+210. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 9)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=smVnVtDCVws&t=0s
+
+211. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 8)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=RLLcTKN9ymg&t=0s
+
+212. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 7)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=adXiqFJ7tCw&t=0s
+
+213. Why do you say that, bro?
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 6)
+     Timestamp: 00:24
+     Source: https://www.youtube.com/watch?v=qbIENCpwlVE&t=24s
+
+214. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 5)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=E20GRw5jWuI&t=0s
+
+215. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 4)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=4K76j_qACdY&t=0s
+
+216. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 3)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=bNEd3protSk&t=0s
+
+217. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=pcV0E8IaTSI&t=0s
+
+218. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 😳 (Pt. 1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=ssl44EJgW8o&t=0s
+
+219. [No clean standalone prompt retained]
+     Title: Guess The Imposter Or Get DUNKED 😳 (Spaghetti Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=8RKNzBNsCv4&t=0s
+
+220. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 WITH CLASSY
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=ObqcpQpQR9Q&t=0s
+
+221. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. Eric Winter (Penguin Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=iJVS2b4zECI&t=0s
+
+222. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 (Monopoly Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Wcee38e_MiA&t=0s
+
+223. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. Eric Winter (Pt. 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=0lxOAENNW2M&t=0s
+
+224. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. Eric Winter (Part 1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=PlJLTDAl2go&t=0s
+
+225. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. Cinna
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=eREGLbvUbsg&t=0s
+
+226. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. SHAQ (Part 3)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=rGnH1ln04Vc&t=0s
+
+227. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. SHAQ (Part 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=vKc6Y5kOxZE&t=0s
+
+228. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. SHAQ (Obama Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=XPrHCP-0g4k&t=0s
+
+229. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 feat. SHAQ
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=7XrfkHBRqhI&t=0s
+
+230. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 (Mark Wahlburg Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=qHFFWBN_TnE&t=0s
+
+231. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 (Aaron Rodgers Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=4ARJKjAphJ8&t=0s
+
+232. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 (Timothee Chalamet Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=9pWTIjp9xpg&t=0s
+
+233. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 (MLK Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=6RWgB3mnnEo&t=0s
+
+234. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 (Tiger Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=p7UMkjTK76g&t=0s
+
+235. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 👀 (Kitchen Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=JU5pvDFgDv8&t=0s
+
+236. [No clean standalone prompt retained]
+     Title: Guess Who’s Faking It CHALLENGE 👀 (Part 11)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=XVOvGoRP_Co&t=0s
+
+237. [No clean standalone prompt retained]
+     Title: Guess Who’s Lying CHALLENGE 👀 (Beers Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=jM8oyWPCE7c&t=0s
+
+238. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 (Kai Cenat Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=8TpQj6UtEBw&t=0s
+
+239. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 (Cursed Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=RYRRiENS-wI&t=0s
+
+240. [No clean standalone prompt retained]
+     Title: Guess Who’s Faking It CHALLENGE 👀 (Pt. 11)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=V02zJsfY8iE&t=0s
+
+241. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. Zach Justice (Pt. 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=pkyuWxoSo7U&t=0s
+
+242. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. Zach Justice (Pt. 1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=pB2MykZtWhw&t=0s
+
+243. Can't name one family member. Yes, you can. No, I can't. Okay, who is it then?
+     Title: Guess The Imposter CHALLENGE 👀 (Morgan Freeman Edition)
+     Timestamp: 00:42
+     Source: https://www.youtube.com/watch?v=gnI9OgueDRY&t=42s
+
+244. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Asian Athlete Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=R6MUPLmMlwo&t=0s
+
+245. [No clean standalone prompt retained]
+     Title: Guess Who’s Faking It CHALLENGE 👀 (Pt. 10)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=_uVXSVAWNRM&t=0s
+
+246. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (White Person Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=NFRtspw0TLg&t=0s
+
+247. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Cancelled Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=7OYzDBz0BEw&t=0s
+
+248. [No clean standalone prompt retained]
+     Title: Who’s The Imposter CHALLENGE 👀 (PUBG Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=ZRkOYYj6VDI&t=0s
+
+249. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Airport Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=d1iwIAB2eCI&t=0s
+
+250. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Mobile Game Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=nMfIjDp49jw&t=0s
+
+251. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Party Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=b4dmVlzA0oo&t=0s
+
+252. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. Full Squad Girls
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=QeqW0TmOsk0&t=0s
+
+253. [No clean standalone prompt retained]
+     Title: Who’s Faking It CHALLENGE 👀 (Part 9)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=1HmsanD_Mmc&t=0s
+
+254. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. Cinna (Pt. 4)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=amrUKovDNfs&t=0s
+
+255. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. Cinna (Pt. 3)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=iVkXKHHO1II&t=0s
+
+256. What do you mean by that?
+     Title: Guess The Imposter CHALLENGE 👀 ft. Cinna (Pt. 2)
+     Timestamp: 00:26
+     Source: https://www.youtube.com/watch?v=JdHo13tjqXk&t=26s
+
+257. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 ft. Cinna (Pt. 1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=4uXmBy6ARDo&t=0s
+
+258. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Part 9)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=K2ps_C86yA8&t=0s
+
+259. [No clean standalone prompt retained]
+     Title: Who's Faking It CHALLENGE 👀 (Part 8)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=kuJTMVevn2o&t=0s
+
+260. [No clean standalone prompt retained]
+     Title: Guess The Imposter 👀 (EXTREME Edition, Pt. 3)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=1hXTYhSnqhA&t=0s
+
+261. [No clean standalone prompt retained]
+     Title: Guess The Imposter 👀 (EXTREME Edition, Pt. 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=wqM7Ny8NqL4&t=0s
+
+262. [No clean standalone prompt retained]
+     Title: Who’s The Imposter? 👀 (EXTREME Edition, Pt. 1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Hw-u6tpwt3U&t=0s
+
+263. [No clean standalone prompt retained]
+     Title: Who’s Faking It? 👀 CHALLENGE (Part 7)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Gp5Nf5A80Ew&t=0s
+
+264. [No clean standalone prompt retained]
+     Title: Who’s Faking It? CHALLENGE 👀 (Part 6)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=In38R669yjw&t=0s
+
+265. [No clean standalone prompt retained]
+     Title: Who’s The Imposter? 👀 feat. Bradley Martyn pt 1
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=NrH2Doj2Eg8&t=0s
+
+266. [No clean standalone prompt retained]
+     Title: Who’s The Imposter CHALLENGE? 👀 ft. Bradley Martyn Pt 1
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=tatmZKYsqDE&t=0s
+
+267. [No clean standalone prompt retained]
+     Title: Who’s The Imposter? CHALLENGE 👀 feat. Bradley Martyn (Ice Spice Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=rt7bEWB3Vv4&t=0s
+
+268. [No clean standalone prompt retained]
+     Title: Who’s The Imposter? CHALLENGE 👀 feat. Bradley Martyn (Shohei Ohtani Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=RA1YqrqkamY&t=0s
+
+269. [No clean standalone prompt retained]
+     Title: Who’s The Imposter? 👀 feat. Bradley Martyn (Wolf Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=pLOYkrbZ4Ts&t=0s
+
+270. [No clean standalone prompt retained]
+     Title: Who's Faking It CHALLENGE? 👀  feat. KYLE (Part 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=G1MjGl_y-gw&t=0s
+
+271. [No clean standalone prompt retained]
+     Title: Who’s Lying? CHALLENGE 👀 (Yellow Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=I38F3ogBqQw&t=0s
+
+272. [No clean standalone prompt retained]
+     Title: Who’s Lying? CHALLENGE 👀 (Restaurant Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=p_441l0_fzs&t=0s
+
+273. [No clean standalone prompt retained]
+     Title: Who’s The Imposter? CHALLENGE 👀 (MLK Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=x4ovWqVRejA&t=0s
+
+274. [No clean standalone prompt retained]
+     Title: Who’s Lying? 👀 (White Rapper Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Ycof_0KS0oc&t=0s
+
+275. [No clean standalone prompt retained]
+     Title: Who’s Faking It? CHALLENGE😳 (Part 5)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=7-DFW8Ig3Qc&t=0s
+
+276. [No clean standalone prompt retained]
+     Title: Who's Lying CHALLENGE 👀 (Sonic Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=_z8MoBREOXA&t=0s
+
+277. [No clean standalone prompt retained]
+     Title: Who’s Faking It? CHALLENGE 👀 feat. Kyle
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=bop0Bzl5bbE&t=0s
+
+278. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Electronics Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=6Rafyvu7PFs&t=0s
+
+279. [No clean standalone prompt retained]
+     Title: Who’s Faking It? CHALLENGE (Fail Edition) 👀💀
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Zp08AB8P2QY&t=0s
+
+280. [No clean standalone prompt retained]
+     Title: Who’s Faking It? 👀 (Hotwing Edition Part 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=2IkQgvezjTk&t=0s
+
+281. [No clean standalone prompt retained]
+     Title: Who’s Faking It? 👀 (Punishment Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=FzhuFYD5BcM&t=0s
+
+282. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Letter “A” Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=pk58Epm5fyw&t=0s
+
+283. [No clean standalone prompt retained]
+     Title: Who’s Faking It? CHALLENGE 😳💀
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=m0bvvPEhio8&t=0s
+
+284. [No clean standalone prompt retained]
+     Title: Who’s Faking It? 😳 (Part 4)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=f5LCgScZ8_0&t=0s
+
+285. [No clean standalone prompt retained]
+     Title: Who’s Faking It? 😳 (Part 3)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=dSNRtXYIGAo&t=0s
+
+286. [No clean standalone prompt retained]
+     Title: Who’s Faking It? 😳 (Part 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=GI_iVe1lwE0&t=0s
+
+287. [No clean standalone prompt retained]
+     Title: Who’s Faking It? 😳 (Part 1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=itpQPGYlkNE&t=0s
+
+288. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Asian Athlete Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=V-GlmdAgbgw&t=0s
+
+289. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 w/ Mikki Mase (Tom Brady Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=ew51rKWtTS0&t=0s
+
+290. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀 w/ Mikki Mase (Shaq Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=aZ6HNLIyrpw&t=0s
+
+291. [No clean standalone prompt retained]
+     Title: Guess The Imposter CHALLENGE 👀  w/ Mikki Mase (The Rock Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=vqEkh0qwiYg&t=0s
+
+292. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (White Athlete Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=KIvpp54rFmk&t=0s
+
+293. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Monopoly Go Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=4yJat1dNJWw&t=0s
+
+294. [No clean standalone prompt retained]
+     Title: Who’s The Imposter CHALLENGE 👀 (Caitlin Clark Edition, Pt 2)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=EX7jl1jvOK4&t=0s
+
+295. [No clean standalone prompt retained]
+     Title: Who’s The Imposter CHALLENGE 👀 (Caitlin Clark Edition, Pt 1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=Lopupk4slSY&t=0s
+
+296. [No clean standalone prompt retained]
+     Title: Who’s The Imposter CHALLENGE 👀 (Tom Brady Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=9tf1CC8M40c&t=0s
+
+297. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Letter Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=5DkWifu7B_w&t=0s
+
+298. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Blue Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=JdAxcf1HjYM&t=0s
+
+299. [No clean standalone prompt retained]
+     Title: Who’s Lying CHALLENGE 👀 (Asian Person Edition)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=0QKDAPXn8yk&t=0s
+
+300. [No clean standalone prompt retained]
+     Title: Who’s Faking It CHALLENGE 😳 (Part 1)
+     Timestamp: 00:00
+     Source: https://www.youtube.com/watch?v=89VTRwmZ8hc&t=0s

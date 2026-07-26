@@ -5,7 +5,7 @@ A Discord social-deduction game for three or more players. Most players receive 
 ## Features
 
 - Nine Discord slash commands
-- 200 Full-Squad-style normal/imposter question pairs
+- 500 Full-Squad-style normal/imposter question pairs
 - Configurable rounds and voting timers
 - Optional untimed voting
 - Automatic scoring and final leaderboard
@@ -126,10 +126,14 @@ The slash commands are synced globally at startup. They are available in every s
 
 ## Question research
 
-The production bank in `questions_custom.py` contains close adaptations of the
-channel's recurring question formats and pairing mechanic. The wording is not
-a bulk verbatim transcript copy. A separate optional script can inspect
-question patterns from relevant Full Squad uploads:
+The production bank contains close adaptations of the channel's recurring
+question formats and pairing mechanic. The original 200 pairs live in
+`questions_custom.py`; the next 300 source-grounded pairs live in
+`questions_additional.py` and include a timestamped source URL on every entry.
+The wording is not a bulk verbatim transcript copy.
+
+A separate optional script can inspect question patterns from relevant Full
+Squad uploads:
 
 ```bash
 python -m pip install -r requirements-research.txt
@@ -140,10 +144,19 @@ python scripts/research_full_squad_questions.py \
 
 The script searches the channel's Videos and Shorts tabs for imposter, liar,
 and faking-game titles. It inspects English caption tracks in memory and keeps
-at most one short, clean prompt candidate plus the video title and source URL.
-It does not download or archive full transcripts. The resulting text file is a
-research trail, not a question bank; production questions should be newly
-written or substantially paraphrased.
+at most one short, clean prompt candidate plus its timestamp, video title, and
+source URL. It does not download or archive full transcripts. The resulting
+text file is a research trail, not a question bank; production questions
+should be newly written or substantially paraphrased.
+
+To research another batch without repeating videos from an earlier report:
+
+```bash
+python scripts/research_full_squad_questions.py \
+  --max-videos 300 \
+  --exclude-report research/full_squad_question_patterns.txt \
+  --output research/full_squad_question_patterns_300_more.txt
+```
 
 YouTube can occasionally reject or rate-limit individual caption requests.
 Those videos are skipped, and the script continues until it has inspected the
@@ -210,7 +223,9 @@ Players must allow DMs from server members. The bot tests DM delivery when a pla
 guess-the-imposter/
 ├── bot.py                 Discord client, commands, events, and health endpoint
 ├── game_manager.py        Lobby, rounds, voting, scoring, and cleanup
-├── questions_custom.py    200 normal/imposter question pairs
+├── questions_custom.py    Loads all 500 normal/imposter question pairs
+├── questions_additional.py
+│                            300 source-grounded question pairs
 ├── requirements.txt       Python dependencies
 ├── requirements-research.txt
 │                            Optional caption-research dependency
